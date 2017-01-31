@@ -1,4 +1,15 @@
-### Calculator example
+# Introduction
+![](https://github.com/greipadmin/greip/raw/master/wiki/Calculator.png)
+
+A simple calculator, displayed as a whole widget or inside a tool window.
+
+## Example 1 (whole widget)
+```java
+final Calculator calculator = new Calculator(parent);
+calculator.setDecimalFormat(new DecimalFormat("#,##0.## €"));
+```
+
+## Example 2 (popup)
 ```java
 package org.greip.demos;
 
@@ -65,7 +76,7 @@ public class CalculatorPopupDemo {
 		// content)
 		adapter.setValueInitializer(() -> BigDecimal.TEN);
 
-		// initialize text widget with zero
+		// initialize text widget with ten
 		txt.setText(format.format(10));
 		txt.setSelection(0, 5);
 
