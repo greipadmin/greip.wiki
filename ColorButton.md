@@ -1,3 +1,6 @@
+# Introduction
+![](https://github.com/greipadmin/greip/raw/master/wiki/ColorButton.png)
+
 # Example 1
 ```java
 	...
