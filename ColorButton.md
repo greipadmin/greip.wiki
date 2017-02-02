@@ -12,9 +12,8 @@
 # Color choosers
 * **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
 * **_ColorChooserRGB_**, selects a color by red, green, blue.
-* **_ColorWheel_**, selects a color from a color wheel.
+* **_ColorWheelChooser_**, selects a color from a color wheel.
 * **_ColorPicker_**, selects a color from a predefined or user defined color list.
-* **Calculator**, a nice calculator for text widgets or as whole widget.
 
 # Example: Use a Listener or SelectionListener
 ```java
