@@ -10,7 +10,6 @@
 * You can also use all SWT Button methods.
 
 # Color choosers
-* **ColorButton**, a button that represents a color and opens one of this color choosers:
 * **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
 * **_ColorChooserRGB_**, selects a color by red, green, blue.
 * **_ColorWheel_**, selects a color from a color wheel.
