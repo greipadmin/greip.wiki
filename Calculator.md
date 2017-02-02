@@ -21,11 +21,11 @@ calculator.setDecimalFormat(new DecimalFormat("#,##0.## €"));
 The simplest way is to use a CalculatorTextAdapter. The adapter handle this tasks: user input verification, open and close calculator and apply calculation results to text widget.
 
 ## Methods of CalculatorTextAdapter
-* **setDecimalFormat**(DecimalFormat) defines the value formatting. Default is "#,##0.##########".
-* **setValueInitializer**(Supplier<BigDecimal>) sets the getter for initial value.
-* **setResultConsumer**(Consumer<BigDecimal>) defines the calculation result consumer.
-* **setCalculatorConfiguerer**(Consumer<Calculator>) defines a callback for calculator initialization.
-* **openCalculatorWhen**(Predicate<Event>) defines the key sequence for open calculator. Default is "=".
+* **setDecimalFormat(DecimalFormat)** defines the value formatting. Default is "#,##0.##########".
+* **setValueInitializer(Supplier\<BigDecimal\>)** sets the getter for initial value.
+* **setResultConsumer(Consumer\<BigDecimal\>)** defines the calculation result consumer.
+* **setCalculatorConfiguerer(Consumer\<Calculator\>)** defines a callback for calculator initialization.
+* **openCalculatorWhen(Predicate\<Event\>)** defines the key sequence for open calculator. Default is "=".
 
 ## Minimal example
 ```java
