@@ -2,11 +2,11 @@
 ![](https://github.com/greipadmin/greip/raw/master/wiki/ColorButton.png)
 
 # Methods
-* **setColorChooserFactory(IColorChooserFactory)** sets a factory for creating color choosers.
-* **setResultConsumer(Consumer<RGB>)** sets a consumer for the selected color.
 * **setRGB(RGB)** set the initial color value.
 * **getRGB()** gets the selected color or the initial color, when no color selected.
 * **chooseRGB(IColorChooserFactory)** for use inside a SelectionListener.
+* **setColorChooserFactory(IColorChooserFactory)** sets a factory for creating color choosers.
+* **setResultConsumer(Consumer<RGB>)** sets a consumer for the selected color.
 * You can also use all SWT Button methods.
 
 # Example: Use a Listener or SelectionListener
