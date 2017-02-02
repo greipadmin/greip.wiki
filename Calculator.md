@@ -17,7 +17,7 @@ final Calculator calculator = new Calculator(parent);
 calculator.setDecimalFormat(new DecimalFormat("#,##0.## €"));
 ```
 
-# Use Calculator in combination with SWT Text widget
+# Use Calculator with SWT Text widget
 The simplest way is to use a CalculatorTextAdapter. The adapter handle this tasks: user input verification, open and close calculator and apply calculation results to text widget.
 
 ## Methods of CalculatorTextAdapter
