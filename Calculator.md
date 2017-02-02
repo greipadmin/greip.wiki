@@ -92,9 +92,10 @@ public static void main(final String[] args) {
 	// optional: define your own result consumer (default is set formatted
 	// value to text field)
 	adapter.setResultConsumer(value -> {
-		final char groupingSeparator = format.getDecimalFormatSymbols().getGroupingSeparator();
+		final DecimalFormatSymbols dfs = format.getDecimalFormatSymbols();
+		final String groupingSeparator = String.valueOf(dfs.getGroupingSeparator());
 
-		txt.setText(format.format(value).replace(String.valueOf(groupingSeparator), ""));
+		txt.setText(format.format(value).replace(groupingSeparator, ""));
 		txt.setSelection(0, txt.getText().length() - 2);
 	});
 
