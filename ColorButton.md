@@ -13,7 +13,11 @@
 * **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
 * **_ColorChooserRGB_**, selects a color by red, green, blue.
 * **_ColorWheelChooser_**, selects a color from a color wheel.
-* **_ColorPicker_**, selects a color from a predefined or user defined color list.
+
+A color chooser has the following features:
+* Define a color resolution (reduces the maximum number of colors).
+* Show/hide RGB info.
+* Preview with old and new color.
 
 # Example: Use a SelectionListener
 ```java
@@ -46,6 +50,35 @@ colorButton.setText("Click me!");
 colorButton.setRGB(shell.getBackground().getRGB());
 
 colorButton.setColorChooserFactory(p -> new ColorWheelChooser(p, ColorResolution.Minimal, false));
+colorButton.setColorConsumer(rgb -> {
+	[ enter your own code here ]
+});
+...
+```
+# Color picker
+* **_ColorPicker_**, selects a color from a predefined or user defined color list. When you call setRGB(RGB), the neares color in the list is selected.
+
+# Color picker example
+```java
+...
+final ColorButton colorButton = new ColorButton(parent);
+colorButton.setText("Background");
+
+// define the color list
+final RGB[] rgbs = new RGB[]
+	{
+		display.getSystemColor(SWT.COLOR_WHITE).getRGB(),
+		display.getSystemColor(SWT.COLOR_YELLOW).getRGB(),
+		display.getSystemColor(SWT.COLOR_GREEN).getRGB(),
+		display.getSystemColor(SWT.COLOR_RED).getRGB(),
+		display.getSystemColor(SWT.COLOR_CYAN).getRGB(),
+		display.getSystemColor(SWT.COLOR_MAGENTA).getRGB(),
+		display.getSystemColor(SWT.COLOR_BLUE).getRGB(),
+		display.getSystemColor(SWT.COLOR_GRAY).getRGB(), 
+		display.getSystemColor(SWT.COLOR_BLACK).getRGB()
+	};
+
+colorButton.setColorChooserFactory(p -> new ColorPicker(p, rgbs));
 colorButton.setColorConsumer(rgb -> {
 	[ enter your own code here ]
 });
