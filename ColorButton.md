@@ -15,7 +15,7 @@
 * **_ColorWheelChooser_**, selects a color from a color wheel.
 * **_ColorPicker_**, selects a color from a predefined or user defined color list.
 
-# Example: Use a Listener or SelectionListener
+# Example: Use a SelectionListener
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
@@ -24,11 +24,14 @@ colorButton.setText("Click me!");
 // initialize with current background rgb
 colorButton.setRGB(shell.getBackground().getRGB());
 
-colorButton.addListener(SWT.Selection, e -> {
-	final RGB rgb = colorButton.chooseRGB(p -> new ColorChooserHSB(p, ColorResolution.Medium, true));
-	// check if new color selected
-	if (rgb != null) {
-		// enter your own code here
+colorButton.addSelectionListener(new SelectionAdapter() {
+	@Override
+	public void widgetSelected(final SelectionEvent e) {
+		final RGB rgb = colorButton.chooseRGB(p -> new ColorChooserHSB(p, ColorResolution.Medium, true));
+		// check if new color selected
+		if (rgb != null) {
+			[ enter your own code here ]
+		}
 	}
 });
 ...
@@ -44,7 +47,7 @@ colorButton.setRGB(shell.getBackground().getRGB());
 
 colorButton.setColorChooserFactory(p -> new ColorWheelChooser(p, ColorResolution.Minimal, false));
 colorButton.setColorConsumer(rgb -> {
-	// enter your own code here
+	[ enter your own code here ]
 });
 ...
 ```
