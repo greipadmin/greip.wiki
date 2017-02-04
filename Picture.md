@@ -4,7 +4,7 @@
 This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, GIF (including animated GIFs), ICO and TIFF.
 
 # Methods
-* **loadImage(String)** or **loadImage(InputStream) loads images from file.
+* **loadImage(String)** or **loadImage(InputStream)** loads images from file.
 * **setImage(Image)** sets the image.
 * **setMinDelay(int)** defines the delay between two images in animated GIFs. Default is 50 ms.
 * **getMinDelay()** gets the current delay.
