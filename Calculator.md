@@ -3,13 +3,17 @@
 
 A simple calculator, displayed as a whole widget or inside a tool window.
 
+# Contructor
+* **Calculator(_Composite parent_)**
+ * _**parent**_ the parent Composite
+
 # Methods
-* **setValue** sets the initial value.
-* **getValue** gets the value after calculation.
-* **setDecimalFormat** sets the format for displaying the value. Default is "#,##0.##########".
-* **setBackground** sets the background color.
-* **setResultBackround** sets the result area background color.
-* **setResultForeground** sets the result area foreground color.
+* **setValue(_BigDecimal_)** sets the initial value.
+* **_BigDecimal_ getValue()** gets the value after calculation.
+* **setDecimalFormat(_DecimalFormat_)** sets the format for displaying the value. Default is "#,##0.##########".
+* **setBackground(_Color_)** sets the background color.
+* **setResultBackround(_Color_)** sets the result area background color.
+* **setResultForeground(_Color_)** sets the result area foreground color.
 
 # Use Calculator as a whole widget
 ```java
@@ -21,11 +25,11 @@ calculator.setDecimalFormat(new DecimalFormat("#,##0.## €"));
 The simplest way is to use a CalculatorTextAdapter. The adapter handle this tasks: user input verification, open and close calculator and apply calculation results to text widget.
 
 ## Methods of CalculatorTextAdapter
-* **setDecimalFormat(DecimalFormat)** defines the value formatting. Default is "#,##0.##########".
-* **setValueInitializer(Supplier\<BigDecimal\>)** sets the getter for initial value.
-* **setResultConsumer(Consumer\<BigDecimal\>)** defines the calculation result consumer.
-* **setCalculatorConfiguerer(Consumer\<Calculator\>)** defines a callback for calculator initialization.
-* **openCalculatorWhen(Predicate\<Event\>)** defines the key sequence for open calculator. Default is "=".
+* **setDecimalFormat(_DecimalFormat_)** defines the value formatting. Default is "#,##0.##########".
+* **setValueInitializer(_Supplier\<BigDecimal\>_)** sets the getter for initial value.
+* **setResultConsumer(_Consumer\<BigDecimal\>_)** defines the calculation result consumer.
+* **setCalculatorConfiguerer(_Consumer\<Calculator\>_)** defines a callback for calculator initialization.
+* **openCalculatorWhen(_Predicate\<Event\>_)** defines the key sequence for open calculator. Default is "=".
 
 ## Minimal example
 ```java
