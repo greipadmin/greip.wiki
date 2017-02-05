@@ -1,12 +1,16 @@
 # Introduction
 ![](https://github.com/greipadmin/greip/raw/master/wiki/ColorButton.png)
 
+# Contructor
+* **ColorButton(_Composite parent_)**
+ * **_parent_** the parent Composite
+
 # Methods
-* **setRGB(RGB)** set the initial color value.
-* **getRGB()** gets the selected color or the initial color, when no color selected.
-* **chooseRGB(IColorChooserFactory)** for use inside a SelectionListener.
-* **setColorChooserFactory(IColorChooserFactory)** sets a factory for creating color choosers.
-* **setResultConsumer(Consumer<RGB>)** sets a consumer for the selected color.
+* **setRGB(_RGB_)** set the initial color value.
+* **_RGB_ getRGB()** gets the selected color or the initial color, when no color selected.
+* **chooseRGB(_IColorChooserFactory_)** for use inside a SelectionListener.
+* **setColorChooserFactory(_IColorChooserFactory_)** sets a factory for creating color choosers.
+* **setResultConsumer(_Consumer<RGB>_)** sets a consumer for the selected color.
 * You can also use all SWT Button methods.
 
 # Color choosers
