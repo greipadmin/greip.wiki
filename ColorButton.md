@@ -23,7 +23,7 @@ A color chooser has the following features:
 * Show/hide RGB info.
 * Preview with old and new color.
 
-# Example: Use a SelectionListener
+## Example: Use a SelectionListener
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
@@ -44,7 +44,7 @@ colorButton.addSelectionListener(new SelectionAdapter() {
 });
 ...
 ```
-# Example: ColorButton without Listeners
+## Example: ColorButton without Listeners
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
@@ -62,7 +62,7 @@ colorButton.setColorConsumer(rgb -> {
 # Color picker
 * **_ColorPicker_**, selects a color from a predefined or user defined color list. When you call setRGB(RGB), the neares color in the list is selected.
 
-# Color picker example
+## Color picker example
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
