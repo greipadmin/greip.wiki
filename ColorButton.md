@@ -19,7 +19,7 @@
 * **_ColorWheelChooser_**, selects a color from a color wheel.
 
 A color chooser has the following features:
-* Define a color resolution (reduces the maximum number of colors).
+* Define a color resolution (reduces the maximum number of displayed colors).
 * Show/hide RGB info.
 * Preview with old and new color.
 
