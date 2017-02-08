@@ -8,3 +8,4 @@ Currently Greip contains the following widgets:
  * **_ColorPicker_**, selects a color from a predefined or user defined color list.
 * **[Calculator](https://github.com/greipadmin/greip/wiki/Calculator)**, a nice calculator for text widgets or as whole widget.
 * **[Picture](https://github.com/greipadmin/greip/wiki/Picture)**, a widget that displays a picture (including animated GIFs).
+* **[Separator](https://github.com/greipadmin/greip/wiki/Separator)**, a separator line with text and image.
