@@ -4,7 +4,7 @@ The Separator widget is composed of a line and optionally an text and an image.
 
 # Constructors
 * **Separator(_Composite parent, int style_)** or
-* **Separator(_Composite parent, int style_, LineStyle lineStyle)**
+* **Separator(_Composite parent, int style_, _LineStyle lineStyle_)**
  * _**parent**_, the parent Composite
  * _**style**_, the style flags SWT.VERTICAL or SWT.HORIZONTAL. The default is SWT.HORIZONTAL.
  * _**lineStyle**_, the style of the line. Default is _LineStyle.ShadowIn_.
