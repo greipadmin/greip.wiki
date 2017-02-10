@@ -1,6 +1,6 @@
 # Introduction
-
 The Separator widget is composed of a line and optionally an text and an image.
+![](https://github.com/greipadmin/greip/raw/master/wiki/Separator.png)
 
 # Constructors
 * **Separator(_Composite parent, int style_)** or
