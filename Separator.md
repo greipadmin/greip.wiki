@@ -1,6 +1,12 @@
 # Introduction
-The Separator widget is composed of a line and optionally an text and an image.
 ![](https://github.com/greipadmin/greip/raw/master/wiki/Separator.png)
+
+The Separator widget is composed of a line and optionally an text and an image.
+
+1. A simple Separator without image and default property values.
+2. A Separator with image, text and line style _Dot_.
+3. This Separator has custom background and foreground colors in combination with line style _ShadowOut_. The long title text is shorten.
+4. A Separator with customized font and colors and line style _Solid_.
 
 # Constructors
 * **Separator(_Composite parent, int style_)** or
