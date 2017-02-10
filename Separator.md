@@ -33,4 +33,31 @@ The Separator widget is composed of a line and optionally an text and an image.
 
 ### Line style
  * **setLineStyle(_LineStyle_)** defines the style of the line.
- * **setLineCap(_int_)**, **setLineWidth(_int_)** and **setLineDashs(_int[]_)** sets the SWT line properties in equivalence to the GC methods. 
+ * **setLineCap(_int_)**, **setLineWidth(_int_)** and **setLineDashs(_int[]_)** sets the SWT line properties in equivalence to the GC methods.
+
+# Example
+```java
+...
+final Separator separator = new Separator(shell, SWT.HORIZONTAL);
+
+separator.setText("Additional informations");
+separator.setMarginHeight(5);
+separator.setMarginWidth(5);
+separator.setLineStyle(LineStyle.Dot);
+
+final InputStream stream = Snippet5.class.getResourceAsStream("ico_info.png");
+separator.loadImage(stream);
+
+separator.addListener(SWT.Selection, e -> {
+	final MessageBox msgBox = new MessageBox(shell);
+
+	if (e.detail == Greip.IMAGE) {
+		msgBox.setMessage("Image click.");
+	} else {
+		msgBox.setMessage("Click.");
+	}
+
+	msgBox.open();
+});
+...
+```
