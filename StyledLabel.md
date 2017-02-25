@@ -1,15 +1,15 @@
 # Introduction
 ![](https://github.com/greipadmin/greip/raw/master/wiki/StyledLabel.png)
 
-The StyledLabel widget represents a label with text formatting.
+The StyledLabel widget represents a user interface object that displays a formatted text and/or an image.
 
 # Constructor
-* **StyledLabel(_Composite parent, int style_)**
- * _**parent**_ the parent Composite
- * _**style**_ the style flags. You can use all style flags defined by SWT Label widget.
+* ```StyledLabel(Composite parent, int style)```
+ * ```parent``` the parent Composite
+ * ```style``` the style flags. You can use all style flags defined by SWT Label widget.
 
 # Methods
-All methods identical to SWT Label widget.
+All methods are identical to SWT Label widget.
 
 # Text formatting
 The text can contains some pseudo-HTML tags for formatting:
@@ -19,7 +19,7 @@ The text can contains some pseudo-HTML tags for formatting:
 * ```<u>...</u>``` to render text in underline
 * ```<b>...</b>``` to render text in bold
 * ```<s>...</s>``` to render strikeout text
-* ```<style fg="{color}" bg="{color}" size="{size}">...</style>``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and fontsize in pixels. All attributes are optional.
+* ```<style fg="{color}" bg="{color}" size="{size}">...</style>``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and font size in pixels. All attributes are optional.
 * ```<link id="{id}" url="{url}">...</link>``` to define a link. The attributes id and url are accessible from selection listener.
 
 # Example
