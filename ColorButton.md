@@ -1,22 +1,22 @@
 # Introduction
 ![](https://github.com/greipadmin/greip/raw/master/wiki/ColorButton.png)
 
-# Contructor
-* **ColorButton(_Composite parent_)**
- * **_parent_** the parent Composite
+# Constructor
+* ```ColorButton(Composite parent)```
+ * ```parent``` the parent Composite
 
 # Methods
-* **setRGB(_RGB_)** set the initial color value.
-* **_RGB_ getRGB()** gets the selected color or the initial color, when no color selected.
-* **chooseRGB(_IColorChooserFactory_)** for use inside a SelectionListener.
-* **setColorChooserFactory(_IColorChooserFactory_)** sets a factory for creating color choosers.
-* **setResultConsumer(_Consumer<RGB>_)** sets a consumer for the selected color.
+* ```setRGB(RGB)``` set the initial color value.
+* ```RGB getRGB()``` gets the selected color or the initial color, when no color selected.
+* ```chooseRGB(IColorChooserFactory)``` for use inside a SelectionListener.
+* ```setColorChooserFactory(IColorChooserFactory)``` sets a factory for creating color choosers.
+* ```setResultConsumer(Consumer<RGB>)``` sets a consumer for the selected color.
 * You can also use all SWT Button methods.
 
 # Color choosers
-* **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
-* **_ColorChooserRGB_**, selects a color by red, green, blue.
-* **_ColorWheelChooser_**, selects a color from a color wheel.
+* ```ColorChooserHSB```, selects a color by hue, brightness and saturation.
+* ```ColorChooserRGB```, selects a color by red, green, blue.
+* ```ColorWheelChooser```, selects a color from a color wheel.
 
 A color chooser has the following features:
 * Define a color resolution (reduces the maximum number of displayed colors).
@@ -60,9 +60,9 @@ colorButton.setColorConsumer(rgb -> {
 ...
 ```
 # Color picker
-* **_ColorPicker_**, selects a color from a predefined or user defined color list. When you call setRGB(RGB), the neares color in the list is selected.
+* ```ColorPicker```, selects a color from a predefined or user defined color list. When you call ```setRGB(RGB)```, the nearest color in the list is selected.
 
-## Color picker example
+## Example: Color picker with user defined color list
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
