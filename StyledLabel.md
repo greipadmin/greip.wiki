@@ -34,6 +34,7 @@ public static void main(final String[] args) {
 	final StyledLabel label = new StyledLabel(shell, SWT.CENTER | SWT.SHADOW_ETCHED_IN | SWT.BORDER);
 	label.setLayoutData(new GridData(280, SWT.DEFAULT));
 	label.setText("Hello <b>world</b>!\n<link id=\"1\">more...</link>");
+	label.setImage(display.getSystemImage(SWT.ICON_INFORMATION));
 
 	label.addListener(SWT.Selection, e -> {
 		final MessageBox msgBox = new MessageBox(shell);
