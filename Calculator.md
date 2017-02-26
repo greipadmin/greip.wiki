@@ -22,7 +22,11 @@ calculator.setDecimalFormat(new DecimalFormat("#,##0.## €"));
 ```
 
 # Use Calculator with an SWT Text widget
-The easiest way is to use an ```CalculatorTextAdapter```. The adapter handles this tasks: user input verification, open and close calculator and apply calculation results to text widget.
+The easiest way is to use an ```CalculatorTextAdapter```. The adapter handles three tasks:
+
+1. user input verification
+1. open and close calculator and 
+1. apply calculation results to text widget.
 
 ## Methods of CalculatorTextAdapter
 * ```setDecimalFormat(DecimalFormat)``` defines the value formatting. Default is "#,##0.##########".
