@@ -23,7 +23,7 @@ A color chooser has the following features:
 * Show/hide RGB info.
 * Preview with old and new color.
 
-## Example: Use a SelectionListener
+## Example: Using SelectionListener
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
