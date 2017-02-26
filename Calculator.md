@@ -3,7 +3,7 @@
 
 A simple calculator, displayed as a whole widget or inside a tool window.
 
-# Contructor
+# Constructor
 * ```Calculator(Composite parent)```
  * ```parent``` the parent Composite
 
