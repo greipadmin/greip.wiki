@@ -3,18 +3,18 @@
 
 This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, GIF (including animated GIFs), ICO and TIFF.
 
-# Constructors
-* **Picture(_Composite parent, int style_)**
- * _**parent**_ a widget which will be the parent of the new Picture widget.
- * _**style**_ the style of widget to construct.
+# Constructor
+* ```Picture(Composite parent, int style)```
+ * ```parent``` a widget which will be the parent of the new Picture widget.
+ * ```style``` the style of widget to construct.
 
 # Methods
-* **loadImage(_String_)** loads an image from the file with the specified name.
-* **loadImage(_InputStream_)** loads an image from the specified input stream.
-* **setImage(_Image_)** sets the image.
-* **scaleTo(Point)** scale the image to specified size. Default is _Point(SWT.DEFAULT, SWT.DEFAULT)_, that means the original image size. _Point(100, SWT.DEFAULT)_ means scale to width 100px and calculate the new height.
+* ```loadImage(String)``` loads an image from the file with the specified name.
+* ```loadImage(InputStream)``` loads an image from the specified input stream.
+* ```setImage(Image)``` sets the image.
+* ```scaleTo(Point)``` scale the image to specified size. Default is ```Point(SWT.DEFAULT, SWT.DEFAULT)```, that means the original image size. ```Point(100, SWT.DEFAULT)``` means scale to width 100px and calculate the new height.
 
-The size of the widget is the scaled size of the image. Is no image loaded, the size is Point(0, 0).
+The size of the widget is the scaled size of the image. Is no image loaded, the size is ```Point(0, 0)```.
 
 # Example
 ```Java
