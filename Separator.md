@@ -4,36 +4,36 @@
 The Separator widget is composed of a line and optionally an text and an image.
 
 1. A simple Separator without image and default property values.
-2. A Separator with image, text and line style _Dot_.
-3. This Separator has custom background and foreground colors in combination with line style _ShadowOut_. The long title text is shorten.
-4. A Separator with customized font and colors and line style _Solid_.
+2. A Separator with image, text and line style ```LineStyle.Dot```.
+3. This Separator has custom background and foreground colors in combination with line style ```LineStyle.ShadowOut```. The long title text was shortened.
+4. A Separator with customized font and colors and line style ```LineStyle.Solid```.
 
 # Constructors
-* **Separator(_Composite parent, int style_)** or
-* **Separator(_Composite parent, int style_, _LineStyle lineStyle_)**
- * _**parent**_, the parent Composite
- * _**style**_, the style flags SWT.VERTICAL or SWT.HORIZONTAL. The default is SWT.HORIZONTAL.
- * _**lineStyle**_, the style of the line. Default is _LineStyle.ShadowIn_.
+* ```Separator(Composite parent, int style)``` or
+* ```Separator(Composite parent, int style, LineStyle lineStyle)```
+ * ```parent```, the parent Composite
+ * ```style```, the style flags ```SWT.VERTICAL``` or ```SWT.HORIZONTAL```. The default is ```SWT.HORIZONTAL```.
+ * ```lineStyle```, the style of the line. Default is ```LineStyle.ShadowIn```.
 
 # Methods
-* **setText(_String_)** set the text to show.
-* **setImage(_Image_)** set the optional image.
-* **setOrientation(_int_)** defines the orientation of the widget (SWT.HORIZONTAL or SWT.VERTICAL).
+* ```setText(String)``` set the text to show.
+* ```setImage(Image)``` set the optional image.
+* ```setOrientation(int)``` defines the orientation of the widget (```SWT.HORIZONTAL``` or ```SWT.VERTICAL```).
 
 ### Colors and font
- * **setBackground(_Color_)** sets the background color.
- * **setForeground(_Color_)** sets the text color.
- * **setLineColor(_Color_)** sets the line color. This color is used for all line styles excluding _ShadowIn_ and _ShadowOut_. Default is the defined foreground color.
- * **setFont(_Font_)** sets the text font.
+ * ```setBackground(Color)``` sets the background color.
+ * ```setForeground(Color)``` sets the text color.
+ * ```setLineColor(Color)``` sets the line color. This color is used for all line styles excluding ```LineStyle.ShadowIn``` and ```LineStyle.ShadowOut```. Default is the defined foreground color.
+ * ```setFont(Font)``` sets the text font.
 
 ### Margins and spacing
- * **setIndent(_int_)** defines the distance between the left border and the image in pixels.
- * **setSpacing(_int_)** defines the space beween image and text in pixels.
- * **setMarginWidth(_int_)** and **setMarginHeight(_int_)** sets the widgets margins.
+ * ```setIndent(int)``` defines the distance between the left border and the image in pixels.
+ * ```setSpacing(int)``` defines the space beween image and text in pixels.
+ * ```setMarginWidth(int)``` and ```setMarginHeight(int)``` sets the widgets margins.
 
 ### Line style
- * **setLineStyle(_LineStyle_)** defines the style of the line.
- * **setLineCap(_int_)**, **setLineWidth(_int_)** and **setLineDashs(_int[]_)** sets the SWT line properties in equivalence to the GC methods.
+ * ```setLineStyle(LineStyle)``` defines the style of the line.
+ * ```setLineCap(int)```, ```setLineWidth(int)``` and ```setLineDashs(int[])``` sets the SWT line properties in equivalence to the GC methods.
 
 # Example
 ```java
