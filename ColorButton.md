@@ -35,7 +35,7 @@ colorButton.setRGB(shell.getBackground().getRGB());
 colorButton.addSelectionListener(new SelectionAdapter() {
 	@Override
 	public void widgetSelected(final SelectionEvent e) {
-		final RGB rgb = colorButton.chooseRGB(p -> new ColorChooserHSB(p, ColorResolution.Medium, true));
+		final RGB rgb = colorButton.chooseRGB(p -> new ColorChooserHSB(p, ColorResolution.Medium, true, true));
 		// check if new color selected
 		if (rgb != null) {
 			[ enter your own code here ]
@@ -53,7 +53,7 @@ colorButton.setText("Click me!");
 // initialize with current background rgb
 colorButton.setRGB(shell.getBackground().getRGB());
 
-colorButton.setColorChooserFactory(p -> new ColorWheelChooser(p, ColorResolution.Minimal, false));
+colorButton.setColorChooserFactory(p -> new ColorWheelChooser(p, ColorResolution.Minimal, false, false));
 colorButton.setColorConsumer(rgb -> {
 	[ enter your own code here ]
 });
