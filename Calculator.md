@@ -10,7 +10,7 @@ A simple calculator, displayed as a whole widget or inside a tool window.
 # Methods
 * ```setValue(BigDecimal)``` sets the initial value.
 * ```BigDecimal getValue()``` gets the value after calculation.
-* ```setDecimalFormat(DecimalFormat)``` sets the format for displaying the value. Default is "#,##0.##########".
+* ```setDecimalFormat(DecimalFormat)``` sets the format for displaying the value. Default is "#0.##########".
 * ```setBackground(Color)``` sets the background color.
 * ```setResultBackround(Color)``` sets the result area background color.
 * ```setResultForeground(Color)``` sets the result area foreground color.
@@ -29,7 +29,7 @@ The easiest way is to use an ```CalculatorTextAdapter```. The adapter handles th
 1. apply calculation results to text widget.
 
 ## Methods of CalculatorTextAdapter
-* ```setDecimalFormat(DecimalFormat)``` defines the value formatting. Default is "#,##0.##########".
+* ```setDecimalFormat(DecimalFormat)``` defines the value formatting. Default is "#0.##########".
 * ```setValueInitializer(Supplier\<BigDecimal\>)``` sets the getter for initial value.
 * ```setResultConsumer(Consumer\<BigDecimal\>)``` defines the calculation result consumer.
 * ```setCalculatorConfiguerer(Consumer\<Calculator\>)``` defines a callback for calculator initialization.
