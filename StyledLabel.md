@@ -19,8 +19,10 @@ The text can contains some pseudo-HTML tags for formatting:
 * ```<u>...</u>``` to render text in underline
 * ```<b>...</b>``` to render text in bold
 * ```<s>...</s>``` to render strikeout text
+* ```<sub>...</sub>``` to render subscript text
+* ```<sup>...</sup>``` to render superscript text
 * ```<style fg="{color}" bg="{color}" size="{size}">...</style>``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and font size in pixels. All attributes are optional.
-* ```<link id="{id}" url="{url}">...</link>``` to define a link. The attributes id and url are accessible from selection listener.
+* ```<link id="{id}" url="{url}">...</link>``` to define a link. The attributes id and url are accessible from selection listeners.
 
 # Example
 ```java
