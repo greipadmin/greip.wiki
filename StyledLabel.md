@@ -25,7 +25,7 @@ The text can contains some pseudo-HTML tags for formatting:
 * ```<sub>``` to render subscript text
 * ```<sup>``` to render superscript text
 * ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and font size in pixels. All attributes are optional.
-* ```<link id="{id}" url="{url}">``` to define a link. The attributes id and url are accessible from selection listeners.
+* ```<a href="{id}" url="{url}">``` to define a link. The attribute href is accessible from selection listeners.
 
 # Example
 ```java
@@ -38,7 +38,7 @@ public static void main(final String[] args) {
 
 	final StyledLabel label = new StyledLabel(shell, SWT.CENTER | SWT.SHADOW_ETCHED_IN | SWT.BORDER);
 	label.setLayoutData(new GridData(280, SWT.DEFAULT));
-	label.setText("Hello <b>world</b>!\n<link id=\"1\">more...</link>");
+	label.setText("Hello <b>world</b>!\n<a href=\"1\">more...</a>");
 
 	label.addListener(SWT.Selection, e -> {
 		final MessageBox msgBox = new MessageBox(shell);
