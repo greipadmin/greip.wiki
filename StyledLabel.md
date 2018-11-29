@@ -7,12 +7,14 @@ The StyledLabel widget represents a user interface object that displays a format
 * ```StyledLabel(Composite parent, int style)```
  * ```parent``` the parent Composite
  * ```style``` the style flags (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
+ * You can also use all style flags from SWT ```Label``` control.
 
 # Methods
-* You can use the standard methods ```get/setText(String)```, ```get/setFont(Font)```, ```setAlignment(int)```, ```get/setForegound(Color)```, ```get/setBackgound(Color)``` and ```get/setOrientation(int)``` and many other methods from ```Composite```.
+* ```setAlignment(int)``` sets the text alignment (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
+* ```int getAlignment()``` returns the current text alignment
 * ```addSelectionListener(SelectionListener)``` the listener is called by clicking links 
 * ```removeSelectionListener(SelectionListener)``` removes the listener from the list of listeners 
-* ```setExceptionHandler(Consumer<SAXException>)``` the handler is called by parser exceptions 
+* ```setExceptionHandler(Consumer<ParseException>)``` the handler is called by parser exceptions 
 
 # Text formatting
 The text can contains some pseudo-HTML tags for formatting:
@@ -25,7 +27,7 @@ The text can contains some pseudo-HTML tags for formatting:
 * ```<sub>``` to render subscript text
 * ```<sup>``` to render superscript text
 * ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and font size in pixels. All attributes are optional.
-* ```<a href="{id}" url="{url}">``` to define a link. The attribute href is accessible from selection listeners.
+* ```<a href="{id}" url="{url}">``` to define a link. The attribute href is optional and accessible from selection listeners.
 
 # Example
 ```java
@@ -44,7 +46,7 @@ public static void main(final String[] args) {
 		final MessageBox msgBox = new MessageBox(shell);
 		final Link link = (Link) e.data;
 
-		msgBox.setMessage("Link id: \"" + link.getId() + "\"");
+		msgBox.setMessage("Link href=\"" + link.href + "\"");
 		msgBox.open();
 	});
 
