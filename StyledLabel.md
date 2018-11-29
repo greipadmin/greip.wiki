@@ -6,15 +6,19 @@ The StyledLabel widget represents a user interface object that displays a format
 # Constructor
 * ```StyledLabel(Composite parent, int style)```
  * ```parent``` the parent Composite
- * ```style``` the style flags (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
- * You can also use all style flags from SWT ```Label``` control.
+ * ```style``` the style flags
+  * the alignment style flags SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY
+  * you can also use all style flags from SWT ```Label``` control
 
 # Methods
 * ```setAlignment(int)``` sets the text alignment (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
 * ```int getAlignment()``` returns the current text alignment
+* ```setWrap(boolean)``` enables or disables automatic line wrapping
+* ```boolean isWrap()``` gets the current line wrap behaviour
 * ```addSelectionListener(SelectionListener)``` the listener is called by clicking links 
 * ```removeSelectionListener(SelectionListener)``` removes the listener from the list of listeners 
 * ```setExceptionHandler(Consumer<ParseException>)``` the handler is called by parser exceptions 
+* you can also use all methods defined by SWT Label control
 
 # Text formatting
 The text can contains some pseudo-HTML tags for formatting:
