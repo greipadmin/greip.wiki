@@ -3,7 +3,7 @@
 
 # Constructor
 * ```ColorButton(Composite parent)```
- * ```parent``` the parent Composite
+  * ```parent``` the parent Composite
 
 # Methods
 * ```setRGB(RGB)``` set the initial color value.
