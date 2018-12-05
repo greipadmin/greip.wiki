@@ -7,8 +7,8 @@ The StyledLabel widget represents a user interface object that displays a format
 * ```StyledLabel(Composite parent, int style)```
  * ```parent``` the parent Composite
  * ```style``` the style flags
-  * the alignment style flags SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY
-  * you can also use all style flags from SWT ```Label``` control
+   * the alignment style flags SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY
+   * you can also use all style flags from SWT ```Label``` control
 
 # Methods
 * ```setAlignment(int)``` sets the text alignment (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
