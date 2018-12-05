@@ -5,7 +5,7 @@ A simple calculator, displayed as a whole widget or inside a tool window.
 
 # Constructor
 * ```Calculator(Composite parent)```
- * ```parent``` the parent Composite
+  * ```parent``` the parent Composite
 
 # Methods
 * ```setValue(BigDecimal)``` sets the initial value.
