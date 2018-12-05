@@ -5,8 +5,8 @@ This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, G
 
 # Constructor
 * ```Picture(Composite parent, int style)```
- * ```parent``` a widget which will be the parent of the new Picture widget.
- * ```style``` the style of widget to construct.
+  * ```parent``` a widget which will be the parent of the new Picture widget.
+  * ```style``` the style of widget to construct.
 
 # Methods
 * ```loadImage(String)``` loads an image from the file with the specified name.
