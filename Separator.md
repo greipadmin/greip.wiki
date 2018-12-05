@@ -11,9 +11,9 @@ The Separator widget is composed of a line and optionally an text and an image.
 # Constructors
 * ```Separator(Composite parent, int style)``` or
 * ```Separator(Composite parent, int style, LineStyle lineStyle)```
- * ```parent```, the parent Composite
- * ```style```, the style flags ```SWT.VERTICAL``` or ```SWT.HORIZONTAL```. The default is ```SWT.HORIZONTAL```.
- * ```lineStyle```, the style of the line. Default is ```LineStyle.ShadowIn```.
+  * ```parent```, the parent Composite
+  * ```style```, the style flags ```SWT.VERTICAL``` or ```SWT.HORIZONTAL```. The default is ```SWT.HORIZONTAL```.
+  * ```lineStyle```, the style of the line. Default is ```LineStyle.ShadowIn```.
 
 # Methods
 * ```setText(String)``` set the text to show.
