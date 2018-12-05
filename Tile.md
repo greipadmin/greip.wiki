@@ -46,4 +46,7 @@
 * ```void setMargins(int marginWidth, int marginHeight)``` defines the controls margin width and height
 * ```Point getMargins()``` returns the margins
 
-#Decorators
+# Decorators
+### PictureDecorator
+### PercentageDecorator
+### CountDecorator
