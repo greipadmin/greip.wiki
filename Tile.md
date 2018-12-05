@@ -9,40 +9,40 @@
 # Methods
 ### Decorator methods
 * ```IDecorator getDecorator()```
-* ```void setDecorator(final IDecorator decorator)```
+* ```void setDecorator(IDecorator decorator)```
 * ```int getDecoratorAlignment()```
-* ```void setDecoratorAlignment(final int alignment)```
+* ```void setDecoratorAlignment(int alignment)```
 * ```Cursor getDecoratorCursor()```
-* ```void setDecoratorCursor(final Cursor cursor)```
+* ```void setDecoratorCursor(Cursor cursor)```
 * ```int getDecoratorSpacing()```
-* ```void setDecoratorSpacing(final int decoratorSpacing)```
+* ```void setDecoratorSpacing(int decoratorSpacing)```
 ### Text section methods
-* ```void addSection(final String text, final int alignment)```
-* ```void addSection(final String text, final int alignment, final Font font, final Color foreground, final boolean wrap)```
-* ```void removeSection(final int index)```
+* ```void addSection(String text, int alignment)```
+* ```void addSection(String text, int alignment, Font font, Color foreground, boolean wrap)```
+* ```void removeSection(int index)```
 * ```void removeAllSections()```
-* ```int getAlignment(final int index)```
-* ```void setAlignment(final int index, final int alignment)```
-* ```Font getFont(final int index)```
-* ```void setFont(final int index, final Font font)```
-* ```Color getForeground(final int index)```
-* ```void setForeground(final int index, final Color foreground)```
-* ```boolean isWrap(final int index)```
-* ```void setWrap(final int index, final boolean wrap)```
-* ```String getText(final int index)```
-* ```void setText(final int index, final String text)```
+* ```int getAlignment(int index)```
+* ```void setAlignment(int index, int alignment)```
+* ```Font getFont(int index)```
+* ```void setFont(int index, Font font)```
+* ```Color getForeground(int index)```
+* ```void setForeground(int index, Color foreground)```
+* ```boolean isWrap(int index)```
+* ```void setWrap(int index, boolean wrap)```
+* ```String getText(int index)```
+* ```void setText(int index, String text)```
 * ```int getTextSpacing()```
-* ```void setTextSpacing(final int textSpacing)```
-* ```void addSelectionListener(final SelectionListener listener)```
-* ```void removeSelectionListener(final SelectionListener listener)```
+* ```void setTextSpacing(int textSpacing)```
+* ```void addSelectionListener(SelectionListener listener)```
+* ```void removeSelectionListener(SelectionListener listener)```
 ### Other methods
 * ```Color getBorderColor()```
-* ```void setBorderColor(final Color borderColor)```
+* ```void setBorderColor(Color borderColor)```
 * ```int getBorderWidth()```
-* ```void setBorderWidth(final int borderWith)```
+* ```void setBorderWidth(int borderWith)```
 * ```int getEdgesRadius()```
-* ```void setEdgeRadius(final int edgeRadius)```
+* ```void setEdgeRadius(int edgeRadius)```
 * ```boolean isHighlight()```
-* ```void setHighlight(final boolean highlight)```
+* ```void setHighlight(boolean highlight)```
 * ```Point getMargins()```
-* ```void setMargins(final int marginWidth, final int marginHeight)```
+* ```void setMargins(int marginWidth, int marginHeight)```
