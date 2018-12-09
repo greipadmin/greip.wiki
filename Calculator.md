@@ -74,7 +74,7 @@ public static void main(final String[] args) {
 	txt.setLayoutData(new GridData(100, SWT.DEFAULT));
 
 	final Label lbl = new Label(shell, SWT.NONE);
-	lbl.setText("Press Ctrl+Enter to open calculator popup.");
+	lbl.setText("Press Shift+Enter to open calculator popup.");
 	lbl.setLayoutData(new GridData(SWT.LEFT, SWT.CENTER, false, false, 2, 1));
 
 	final CalculatorTextAdapter adapter = new CalculatorTextAdapter(txt);
