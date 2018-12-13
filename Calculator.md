@@ -81,7 +81,7 @@ public static void main(final String[] args) {
 
 	// optional: define your own decimal format (default is
 	// "#,##0.##########")
-	final DecimalFormat format = new DecimalFormat("#,##0.00 €");
+	final DecimalFormat format = (DecimalFormat) NumberFormat.getCurrencyInstance(Locale.US);
 	format.setMaximumIntegerDigits(6);
 
 	adapter.setDecimalFormat(format);
