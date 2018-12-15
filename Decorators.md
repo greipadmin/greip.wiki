@@ -53,3 +53,29 @@ Displays an percentage value as animated graphic.
 
 # CountDecorator
 Displays an absolute value as animated graphic.
+```java
+public static void main(final String[] args) {
+  final Display display = new Display();
+  final Shell shell = new Shell(display);
+
+  // creates and configuere the decorator
+  final CountDecorator decorator = new CountDecorator(shell);
+  decorator.setForeground(display.getSystemColor(SWT.COLOR_DARK_RED));
+  decorator.showAnimation(true);
+
+  // set the decorators value
+  decorator.setValue(234);
+
+  // adds a listener to paint the decorator
+  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
+
+  shell.setText("Greip - CountDecorator Example");
+  shell.setSize(300, 150);
+  shell.open();
+
+  while (!shell.isDisposed()) {
+    if (!display.readAndDispatch()) display.sleep();
+  }
+  display.dispose();
+}
+```
