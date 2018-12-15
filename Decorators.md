@@ -54,6 +54,19 @@ Displays an percentage value as animated graphic.
 # CountDecorator
 Displays an absolute value as animated graphic.
 
+## Methods
+* ```void setFont(final Font font)```, sets the text font
+* ```void setForeground(final Color color)```, sets the foreground color
+* ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
+* ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
+* ```void setValue(int value)```, sets the displayed value
+* ```void setShowAnimation(boolean animate)```, enables or disables the animation
+* ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, 
+
+You can also use all related getters.
+
+## Example
+
 ![](https://github.com/greipadmin/greip/raw/master/wiki/CountDecorator.png)
 
 ```java
@@ -61,13 +74,13 @@ public static void main(final String[] args) {
   final Display display = new Display();
   final Shell shell = new Shell(display);
 
-  // creates and configuere the decorator
+  // creates the decorator and set value
   final CountDecorator decorator = new CountDecorator(shell);
-  decorator.setForeground(display.getSystemColor(SWT.COLOR_DARK_RED));
-  decorator.showAnimation(true);
-
-  // set the decorators value
   decorator.setValue(234);
+  decorator.setForeground(display.getSystemColor(SWT.COLOR_BLUE));
+
+  // adds a listener to paint the decorator
+  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
 
   // adds a listener to paint the decorator
   shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
