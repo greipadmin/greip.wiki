@@ -25,6 +25,29 @@ Paint an image to the parent control. Supports all image formats supported by ``
 * ```void setImage(Image image)```, sets an image
 * ```void scaleTo(final Point scaleTo)```, scales the image to the defined size
 
+## Example
+```java
+public static void main(final String[] args) {
+  final Display display = new Display();
+  final Shell shell = new Shell(display);
+
+  // creates the decorator and sets the image
+  final ImageDecorator decorator = new ImageDecorator(shell);
+  decorator.setImage(display.getSystemImage(SWT.ICON_INFORMATION));
+
+  // adds a listener to paint the decorator
+  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
+
+  shell.setText("Greip - ImageDecorator Example");
+  shell.setSize(300, 100);
+  shell.open();
+
+  while (!shell.isDisposed()) {
+    if (!display.readAndDispatch()) display.sleep();
+  }
+  display.dispose();
+}
+```
 # PercentageDecorator
 Displays an percentage value as animated graphic.
 
