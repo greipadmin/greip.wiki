@@ -53,6 +53,9 @@ Displays an percentage value as animated graphic.
 
 # CountDecorator
 Displays an absolute value as animated graphic.
+
+![](https://github.com/greipadmin/greip/raw/master/wiki/CountDecorator.png)
+
 ```java
 public static void main(final String[] args) {
   final Display display = new Display();
