@@ -1,7 +1,7 @@
-# Decorators
+# Intoduction
 Decorators are graphical components to visualize data or images. You can also use all decorators for your own widgets.
 ## IDecorator
-IDecorator is the interface that is used by controls to paint decorators.
+IDecorator is the interface that is used by controls to paint decorators. All decorators must implement this interface. The base implementation is ```AbstractDecorator```.
 ### Methods
 * ```void doPaint(GC gc, int x, int y)```, paints the decorator to the specified GC.
 * ```Point getSize()```, returns the size of the decorator
@@ -17,11 +17,16 @@ AbstractDecorator is the base implementation of the ```IDecorator``` interface. 
 * ```Control getParent()```, returns the parent control
 * ```void redraw()```, force decorator paintig by redrawing the parent control
 
-## ImageDecorator
-Displays an images.
+# ImageDecorator
+Paint an image to the parent control. Supports all image formats supported by ```ImageLoader```plus animated GIFs.
+## Methods
+* ```void loadImage(InputStream stream)```, loads an image from input stream
+* ```void loadImage(String filename)```, loads an image from the file
+* ```void setImage(Image image)```, sets an image
+* ```void scaleTo(final Point scaleTo)```, scales the image to the defined size
 
-## PercentageDecorator
+# PercentageDecorator
 Displays an percentage value as animated graphic.
 
-## CountDecorator
+# CountDecorator
 Displays an absolute value as animated graphic.
