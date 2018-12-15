@@ -5,10 +5,10 @@ The StyledLabel widget represents a user interface object that displays a format
 
 # Constructor
 * ```StyledLabel(Composite parent, int style)```
- * ```parent``` the parent Composite
- * ```style``` the style flags
-   * the alignment style flags SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY
-   * you can also use all style flags from SWT ```Label``` control
+  * ```parent``` the parent Composite
+  * ```style``` the style flags
+    * the alignment style flags SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY
+    * you can also use all style flags from SWT ```Label``` control
 
 # Methods
 * ```setAlignment(int)``` sets the text alignment (SWT.LEFT, SWT.CENTER, SWT.RIGHT and Greip.JUSTIFY)
@@ -30,8 +30,8 @@ The text can contains some pseudo-HTML tags for formatting:
 * ```<s>``` to render strikeout text
 * ```<sub>``` to render subscript text
 * ```<sup>``` to render superscript text
-* ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) and font size in pixels. All attributes are optional.
-* ```<a href="{id}" url="{url}">``` to define a link. The attribute href is optional and accessible from selection listeners.
+* ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) the font size in pixels and the font name. All attributes are optional.
+* ```<a href="{id}">``` to define a link. The attribute href is optional and accessible from selection listeners.
 
 # Example
 ```java
