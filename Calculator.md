@@ -95,8 +95,9 @@ public static void main(final String[] args) {
     final DecimalFormatSymbols dfs = format.getDecimalFormatSymbols();
     final String groupingSeparator = String.valueOf(dfs.getGroupingSeparator());
 
+    // remove grouping separator
     txt.setText(format.format(value).replace(groupingSeparator, ""));
-    txt.setSelection(0, txt.getText().length() - 2);
+    txt.selectAll();
   });
 
   // optional: define your own value initializer (default is text field content)
