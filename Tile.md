@@ -1,6 +1,8 @@
 # Introduction
 ![](https://github.com/greipadmin/greip/raw/master/wiki/Tile.png)
 
+Tile is a powerful widget with many formatted text sections in combination with a graphical decorator.
+
 # Constructor
 * ```Tile(Composite parent, int style)```
   * ```parent``` the parent Composite
@@ -47,6 +49,12 @@
 * ```Point getMargins()``` returns the margins
 
 # Decorators
-### PictureDecorator
-### PercentageDecorator
-### CountDecorator
+Decorators are graphical components to visualize data or images. You can also use all decorators for your own widgets.
+## ImageDecorator
+Displays an images.
+
+## PercentageDecorator
+Displays an percentage value as animated graphic.
+
+## CountDecorator
+Displays an absolute value as animated graphic.
