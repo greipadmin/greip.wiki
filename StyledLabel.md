@@ -23,15 +23,15 @@ The StyledLabel widget represents a user interface object that displays a format
 # Text formatting
 The text can contains some pseudo-HTML tags for formatting:
 
-* ```<br/>``` for adding a line break
-* ```<i>``` to render text in italic
-* ```<u>``` to render text in underline
+* ```<a href="{id}">``` to define a link. The attribute href is optional and accessible from selection listeners.
 * ```<b>``` to render text in bold
+* ```<br/>``` for adding a line break (platform dependent line breaks are also supported)
+* ```<i>``` to render text in italic
 * ```<s>``` to render strikeout text
+* ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) the font size in pixels and the font name. All attributes are optional.
 * ```<sub>``` to render subscript text
 * ```<sup>``` to render superscript text
-* ```<style fg="{color}" bg="{color}" size="{size}" font="{name}">``` to define text foreground and background color as HTML color code (e.g. ```#FFAABB```) the font size in pixels and the font name. All attributes are optional.
-* ```<a href="{id}">``` to define a link. The attribute href is optional and accessible from selection listeners.
+* ```<u>``` to render text in underline
 
 # Example
 ```java
