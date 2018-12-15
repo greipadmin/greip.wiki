@@ -36,32 +36,30 @@ The text can contains some pseudo-HTML tags for formatting:
 # Example
 ```java
 public static void main(final String[] args) {
-	final Display display = new Display();
-	final Shell shell = new Shell(display);
+  final Display display = new Display();
+  final Shell shell = new Shell(display);
 
-	shell.setLayout(new GridLayout());
-	shell.setText("Greip - StyledLabel Demo");
+  shell.setLayout(new GridLayout());
+  shell.setText("Greip - StyledLabel Demo");
 
-	final StyledLabel label = new StyledLabel(shell, SWT.CENTER | SWT.SHADOW_ETCHED_IN | SWT.BORDER);
-	label.setLayoutData(new GridData(280, SWT.DEFAULT));
-	label.setText("Hello <b>world</b>!\n<a href=\"1\">more...</a>");
+  final StyledLabel label = new StyledLabel(shell, SWT.CENTER | SWT.SHADOW_ETCHED_IN | SWT.BORDER);
+  label.setLayoutData(new GridData(280, SWT.DEFAULT));
+  label.setText("Hello <b>world</b>!\n<a href=\"1\">more...</a>");
 
-	label.addListener(SWT.Selection, e -> {
-		final MessageBox msgBox = new MessageBox(shell);
-		final Link link = (Link) e.data;
+  label.addListener(SWT.Selection, e -> {
+    final MessageBox msgBox = new MessageBox(shell);
+    final Link link = (Link) e.data;
 
-		msgBox.setMessage("Link href=\"" + link.href + "\"");
-		msgBox.open();
-	});
+    msgBox.setMessage("Link href=\"" + link.href + "\"");
+    msgBox.open();
+  });
 
-	shell.pack();
-	shell.open();
+  shell.pack();
+  shell.open();
 
-	while (!shell.isDisposed()) {
-		if (!display.readAndDispatch()) {
-			display.sleep();
-		}
-	}
-	display.dispose();
+  while (!shell.isDisposed()) {
+    if (!display.readAndDispatch()) display.sleep();
+  }
+  display.dispose();
 }
 ```
