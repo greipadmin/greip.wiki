@@ -10,7 +10,7 @@ Tile is a powerful widget with many formatted text sections in combination with 
 
 # Methods
 ### Decorator methods
-* ```void setDecorator(IDecorator decorator)``` sets the decorator (see **Decorators**)
+* ```void setDecorator(IDecorator decorator)``` sets the decorator (see **[Decorators](https://github.com/greipadmin/greip/wiki/Decorator)**)
 * ```IDecorator getDecorator()``` gets the current decorator
 * ```void setDecoratorAlignment(int alignment)``` sets the alignment of the decorator
 * ```int getDecoratorAlignment()``` returns the decorator alignment
@@ -47,14 +47,3 @@ Tile is a powerful widget with many formatted text sections in combination with 
 * ```boolean isHighlight()``` returns whether or not highlighting is enabled
 * ```void setMargins(int marginWidth, int marginHeight)``` defines the controls margin width and height
 * ```Point getMargins()``` returns the margins
-
-# Decorators
-Decorators are graphical components to visualize data or images. You can also use all decorators for your own widgets.
-## ImageDecorator
-Displays an images.
-
-## PercentageDecorator
-Displays an percentage value as animated graphic.
-
-## CountDecorator
-Displays an absolute value as animated graphic.
