@@ -12,7 +12,7 @@ Currently Greip contains the following widgets:
 * **[StyledLabel](https://github.com/greipadmin/greip/wiki/StyledLabel)**, a label widget for formatted text.
 * **[Tile](https://github.com/greipadmin/greip/wiki/Tile)**, a powerful widget with many formatted text sections and a graphical decorator.
 
-Greip contains also the following useful classes:
+Greip also contains the following useful classes:
 * **[Decorators](https://github.com/greipadmin/greip/wiki/Decorator)**, decorates controls with graphical content.
   * **_ImageDecorator_**, displays a picture (including animated GIFs).
   * **_PercentageDecorator_**, displays a percentage value as animated graphic.
