@@ -59,9 +59,10 @@ Displays an absolute value as animated graphic.
 * ```void setForeground(final Color color)```, sets the foreground color
 * ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
 * ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
-* ```void setValue(int value)```, sets the displayed value
 * ```void setShowAnimation(boolean animate)```, enables or disables the animation
-* ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, 
+* ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
+* ```void setTextColor(Color color)```, defines text color (default is ```getForeground()```)
+* ```void setValue(int value)```, sets the displayed value
 
 You can also use all related getters.
 
@@ -78,9 +79,6 @@ public static void main(final String[] args) {
   final CountDecorator decorator = new CountDecorator(shell);
   decorator.setValue(234);
   decorator.setForeground(display.getSystemColor(SWT.COLOR_BLUE));
-
-  // adds a listener to paint the decorator
-  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
 
   // adds a listener to paint the decorator
   shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
