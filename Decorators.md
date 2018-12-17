@@ -77,8 +77,9 @@ public static void main(final String[] args) {
 
   // creates the decorator and set value
   final CountDecorator decorator = new CountDecorator(shell);
-  decorator.setValue(234);
+  decorator.setValue(73);
   decorator.setForeground(display.getSystemColor(SWT.COLOR_BLUE));
+  decorator.setCircleColor(display.getSystemColor(SWT.COLOR_DARK_GRAY));
 
   // adds a listener to paint the decorator
   shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
