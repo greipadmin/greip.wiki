@@ -56,12 +56,12 @@ Displays an absolute value as animated graphic.
 
 ## Methods
 * ```void setFont(final Font font)```, sets the text font
-* ```void setForeground(final Color color)```, sets the foreground color
+* ```void setForeground(final Color color)```, sets the foreground (text) color
 * ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
 * ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
 * ```void setShowAnimation(boolean animate)```, enables or disables the animation
 * ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
-* ```void setTextColor(Color color)```, defines text color (default is ```getForeground()```)
+* ```void setCircleColor(Color color)```, defines the circle color
 * ```void setValue(int value)```, sets the displayed value
 
 You can also use all related getters.
