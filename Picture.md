@@ -9,12 +9,14 @@ This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, G
   * ```style``` the style of widget to construct.
 
 # Methods
-* ```loadImage(String)``` loads an image from the file with the specified name.
-* ```loadImage(InputStream)``` loads an image from the specified input stream.
-* ```setImage(Image)``` sets the image.
-* ```scaleTo(Point)``` scale the image to specified size. Default is ```Point(SWT.DEFAULT, SWT.DEFAULT)```, that means the original image size. ```Point(100, SWT.DEFAULT)``` means scale to width 100px and calculate the new height.
-* ```setBorderWidth(int)``` sets the border width.
-* ```setBorderColor(Color)``` sets the border color.
+* ```void loadImage(String)``` loads an image from the file with the specified name.
+* ```void loadImage(InputStream)``` loads an image from the specified input stream.
+* ```void setImage(Image)``` sets the image.
+* ```void scaleTo(Point)``` scale the image to specified size. Default is ```Point(SWT.DEFAULT, SWT.DEFAULT)```, that means the original image size. ```Point(100, SWT.DEFAULT)``` means scale to width 100px and calculate the new height.
+* ```void setBorderWidth(int)``` sets the border width.
+* ```int getBorderWidth()``` returns the current border width.
+* ```void setBorderColor(Color)``` sets the border color.
+* ```Color getBorderColor()``` returns the current border color.
 
 The size of the widget is the scaled size of the image. Is no image loaded, the size is ```Point(0, 0)```.
 
