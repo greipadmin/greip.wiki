@@ -1,12 +1,12 @@
 # Greip - Additional SWT Widgets
 Currently Greip contains the following widgets:
 
+* **[Calculator](https://github.com/greipadmin/greip/wiki/Calculator)**, a nice calculator for text widgets or as whole widget.
 * **[ColorButton](https://github.com/greipadmin/greip/wiki/ColorButton)**, a button that represents a color and use one of this color choosers:
   * **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
   * **_ColorChooserRGB_**, selects a color by red, green, blue.
   * **_ColorWheel_**, selects a color from a color wheel.
   * **_ColorPicker_**, selects a color from a predefined or user defined color list.
-* **[Calculator](https://github.com/greipadmin/greip/wiki/Calculator)**, a nice calculator for text widgets or as whole widget.
 * **[FontButton](https://github.com/greipadmin/greip/wiki/FontButton)** allow the user to select a font.
 * **[Picture](https://github.com/greipadmin/greip/wiki/Picture)**, a widget that displays a picture (including animated GIFs).
 * **[Separator](https://github.com/greipadmin/greip/wiki/Separator)**, a separator line with text and image.
