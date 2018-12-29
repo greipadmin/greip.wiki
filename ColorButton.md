@@ -35,7 +35,7 @@ colorButton.setRGB(shell.getBackground().getRGB());
 colorButton.addSelectionListener(new SelectionAdapter() {
 	@Override
 	public void widgetSelected(final SelectionEvent e) {
-		final RGB rgb = colorButton.chooseRGB(p -> new ColorChooserHSB(p, ColorResolution.Medium, true, true));
+		final RGB rgb = colorButton.chooseRGB(new ColorChooserHSB.Factory(ColorResolution.Medium, true, true));
 		// check if new color selected
 		if (rgb != null) {
 			[ enter your own code here ]
