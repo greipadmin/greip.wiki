@@ -53,7 +53,7 @@ colorButton.setText("Click me!");
 // initialize with current background rgb
 colorButton.setRGB(shell.getBackground().getRGB());
 
-colorButton.setColorChooserFactory(p -> new ColorWheelChooser(p, ColorResolution.Minimal, false, false));
+colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal, false, false));
 colorButton.setColorConsumer(rgb -> {
 	[ enter your own code here ]
 });
@@ -82,7 +82,7 @@ final RGB[] rgbs = new RGB[]
 		display.getSystemColor(SWT.COLOR_BLACK).getRGB()
 	};
 
-colorButton.setColorChooserFactory(p -> new ColorPicker(p, rgbs));
+colorButton.setColorChooserFactory(new ColorPicker.Factory(rgbs));
 colorButton.setColorConsumer(rgb -> {
 	[ enter your own code here ]
 });
