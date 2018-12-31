@@ -29,6 +29,6 @@ dialog.setFilterExtensions(new String[] { "*.bmp;*.gif;*.jpg;*.png" });
 final String filename = dialog.open();
 
 if (filename != null) {
-	picture.loadImage(filename);
+  picture.loadImage(filename);
 }
 ```
