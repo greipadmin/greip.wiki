@@ -1,6 +1,8 @@
 # Introduction
 ![](https://github.com/greipadmin/greip/raw/master/wiki/ColorButton.png)
 
+The ColorButton widget allow the user to select a color. You can use different color choosers for the color models RGB and HSB, a color wheel and a color list.
+
 # Constructor
 * ```ColorButton(Composite parent)```
   * ```parent``` the parent Composite
@@ -33,14 +35,14 @@ colorButton.setText("Click me!");
 colorButton.setRGB(shell.getBackground().getRGB());
 
 colorButton.addSelectionListener(new SelectionAdapter() {
-	@Override
-	public void widgetSelected(final SelectionEvent e) {
-		final RGB rgb = colorButton.chooseRGB(new ColorChooserHSB.Factory(ColorResolution.Medium, true, true));
-		// check if new color selected
-		if (rgb != null) {
-			[ enter your own code here ]
-		}
-	}
+  @Override
+  public void widgetSelected(final SelectionEvent e) {
+    final RGB rgb = colorButton.chooseRGB(new ColorChooserHSB.Factory(ColorResolution.Medium, true, true));
+    // check if new color selected
+    if (rgb != null) {
+      [ enter your own code here ]
+    }
+  }
 });
 ...
 ```
@@ -55,7 +57,7 @@ colorButton.setRGB(shell.getBackground().getRGB());
 
 colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal, false, false));
 colorButton.setColorConsumer(rgb -> {
-	[ enter your own code here ]
+  [ enter your own code here ]
 });
 ...
 ```
@@ -69,8 +71,7 @@ final ColorButton colorButton = new ColorButton(parent);
 colorButton.setText("Background");
 
 // define the color list
-final RGB[] rgbs = new RGB[]
-	{
+final RGB[] rgbs = new RGB[] {
 		display.getSystemColor(SWT.COLOR_WHITE).getRGB(),
 		display.getSystemColor(SWT.COLOR_YELLOW).getRGB(),
 		display.getSystemColor(SWT.COLOR_GREEN).getRGB(),
@@ -79,12 +80,11 @@ final RGB[] rgbs = new RGB[]
 		display.getSystemColor(SWT.COLOR_MAGENTA).getRGB(),
 		display.getSystemColor(SWT.COLOR_BLUE).getRGB(),
 		display.getSystemColor(SWT.COLOR_GRAY).getRGB(), 
-		display.getSystemColor(SWT.COLOR_BLACK).getRGB()
-	};
+		display.getSystemColor(SWT.COLOR_BLACK).getRGB()};
 
 colorButton.setColorChooserFactory(new ColorPicker.Factory(rgbs));
 colorButton.setColorConsumer(rgb -> {
-	[ enter your own code here ]
+  [ enter your own code here ]
 });
 ...
 ```
