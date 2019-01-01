@@ -1,5 +1,5 @@
 # Intoduction
-Decorators are graphical components to visualize data or images. You can also use all decorators for your own widgets.
+Decorators are graphical components to visualize data or images. Decorators are used by Greip widgets (e.g. Picture, Tile). You can also use all decorators for your own widgets.
 ## IDecorator
 IDecorator is the interface that is used by controls to paint decorators. All decorators must implement this interface. The base implementation is ```AbstractDecorator```.
 ### Methods
