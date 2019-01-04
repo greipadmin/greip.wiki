@@ -9,11 +9,14 @@ The FontButton widget allow the user to select a font from all available fonts i
   * ```style``` the style of widget to construct.
 
 # Methods
-* ```FontData getFontData()``` returns the selected font data object or null if no font is selected.
+* ```FontData getFontData()``` returns the selected font data object.
 * ```void setFontData(final FontData fontData)``` sets the initial font data. If no font data is set the system font is used.
-* ```RGB getFontColor()``` gets the selected font color or null if no font is selected or no color chooser factory is set.
+* ```RGB getFontColor()``` gets the selected font color or null if no color chooser factory is set.
 * ```void setFontColor(final RGB fontColor)``` sets the initial font color. The font color is only used when a color chooser factory is defined.
 * ```void setColorChooserFactory(final IColorChooserFactory factory)``` sets the factory for creating the color chooser.
+* ```boolean chooseFont()``` opens the font selection popup (for use inside a selection listener).
+* ```void setDropDownArrowVisible(boolean)``` switch visibility of drop down arrow.
+* ```boolean isDropDownArrowVisible()``` returns the visibility of drop down arrow.
 
 # Example
 ```Java
@@ -49,18 +52,20 @@ public static void main(final String[] args) {
 
   // add selection listener
   button.addListener(SWT.Selection, e -> {
-    // get selected font and color
-    final FontData fd = button.getFontData();
-    final RGB rgb = button.getFontColor();
+    if (chooseFont()) {
+      // get selected font and color
+      final FontData fd = button.getFontData();
+      final RGB rgb = button.getFontColor();
 
-    // apply the selected font
-    fontRegistry.put(fd.toString(), new FontData[] { fd });
-    lblFontName.setFont(fontRegistry.get(fd.toString()));
-    lblFontName.setText(fd.getName());
+      // apply the selected font
+      fontRegistry.put(fd.toString(), new FontData[] { fd });
+      lblFontName.setFont(fontRegistry.get(fd.toString()));
+      lblFontName.setText(fd.getName());
 
-    // apply the selected color
-    colorRegistry.put(rgb.toString(), rgb);
-    lblFontName.setForeground(colorRegistry.get(rgb.toString()));
+      // apply the selected color
+      colorRegistry.put(rgb.toString(), rgb);
+      lblFontName.setForeground(colorRegistry.get(rgb.toString()));
+    }
   });
 
   shell.open();
