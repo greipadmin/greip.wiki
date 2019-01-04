@@ -43,15 +43,16 @@ public static void main(final String[] args) {
   lblFontName.setLayoutData(new GridData(SWT.FILL, SWT.FILL, true, true));
   lblFontName.setBackground(display.getSystemColor(SWT.COLOR_WHITE));
 
-  // sets the initial font
-  button.setFontData(lblFontName.getFont().getFontData()[0]);
-
-  // define color chooser factory and initial color (optional)
+  // define color chooser factory
   button.setColorChooserFactory(new ColorChooserHSB.Factory(ColorResolution.Maximal, true, true));
-  button.setFontColor(lblFontName.getForeground().getRGB());
 
   // add selection listener
   button.addListener(SWT.Selection, e -> {
+    // sets the initial font and color
+    button.setFontData(lblFontName.getFont().getFontData()[0]);
+    button.setFontColor(lblFontName.getForeground().getRGB());
+
+    // open the font chooser popup
     if (chooseFont()) {
       // get selected font and color
       final FontData fd = button.getFontData();
