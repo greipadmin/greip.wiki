@@ -8,11 +8,13 @@ The ColorButton widget allow the user to select a color. You can use different c
   * ```parent``` the parent Composite
 
 # Methods
-* ```setRGB(RGB)``` set the initial color value.
+* ```void setRGB(RGB)``` set the initial color value.
 * ```RGB getRGB()``` gets the selected color or the initial color, when no color selected.
-* ```chooseRGB(IColorChooserFactory)``` for use inside a SelectionListener.
-* ```setColorChooserFactory(IColorChooserFactory)``` sets a factory for creating color choosers.
-* ```setResultConsumer(Consumer<RGB>)``` sets a consumer for the selected color.
+* ```boolean chooseRGB()``` opens the color chooser and allows the user to select a color (for use inside a selection listener).
+* ```void setColorChooserFactory(IColorChooserFactory)``` sets a factory for creating the color chooser.
+* ```void setResultConsumer(Consumer<RGB>)``` sets a consumer for the selected color.
+* ```void setDropDownArrowVisible(boolean)``` switch visibility of drop down arrow.
+* ```boolean isDropDownArrowVisible()``` returns the visibility of drop down arrow.
 * You can also use all SWT Button methods.
 
 # Color choosers
@@ -25,7 +27,7 @@ A color chooser has the following features:
 * Show/hide RGB info.
 * Preview with old and new color.
 
-## Example: Using SelectionListener
+## Example: Using SelectionListener and default color chooser
 ```java
 ...
 final ColorButton colorButton = new ColorButton(parent);
@@ -37,9 +39,8 @@ colorButton.setRGB(shell.getBackground().getRGB());
 colorButton.addSelectionListener(new SelectionAdapter() {
   @Override
   public void widgetSelected(final SelectionEvent e) {
-    final RGB rgb = colorButton.chooseRGB(new ColorChooserHSB.Factory(ColorResolution.Medium, true, true));
-    // check if new color selected
-    if (rgb != null) {
+    if (colorButton.chooseRGB()) {
+      RGB rgb = colorButton.getRGB();
       [ enter your own code here ]
     }
   }
@@ -55,7 +56,10 @@ colorButton.setText("Click me!");
 // initialize with current background rgb
 colorButton.setRGB(shell.getBackground().getRGB());
 
+// define the color chooser factory
 colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal, false, false));
+
+// the color consumer is called when a color was selected by user
 colorButton.setColorConsumer(rgb -> {
   [ enter your own code here ]
 });
