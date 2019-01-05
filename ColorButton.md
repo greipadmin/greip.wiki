@@ -4,7 +4,7 @@
 The ColorButton widget allow the user to select a color. You can use different color choosers for the color models RGB and HSB, a color wheel and a color list.
 
 # Constructor
-* ```ColorButton(Composite parent)```
+* ```ColorButton(Composite parent, int style)```
   * ```parent``` the parent Composite
   * ```style``` the style of widget to construct.
 
