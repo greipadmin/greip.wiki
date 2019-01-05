@@ -13,7 +13,7 @@ The ColorButton widget allow the user to select a color. You can use different c
 * ```RGB getRGB()``` gets the selected color or the initial color, when no color selected.
 * ```boolean chooseRGB()``` opens the color chooser and allows the user to select a color (for use inside a selection listener).
 * ```void setColorChooserFactory(IColorChooserFactory)``` sets a factory for creating the color chooser.
-* ```void setResultConsumer(Consumer<RGB>)``` sets a consumer for the selected color.
+* ```void setColorConsumer(Consumer<RGB>)``` sets a consumer for the selected color.
 * ```void setDropDownArrowVisible(boolean)``` switch visibility of drop down arrow.
 * ```boolean isDropDownArrowVisible()``` returns the visibility of drop down arrow.
 * You can also use all SWT Button methods.
