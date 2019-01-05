@@ -6,6 +6,7 @@ The ColorButton widget allow the user to select a color. You can use different c
 # Constructor
 * ```ColorButton(Composite parent)```
   * ```parent``` the parent Composite
+  * ```style``` the style of widget to construct.
 
 # Methods
 * ```void setRGB(RGB)``` set the initial color value.
@@ -30,7 +31,7 @@ A color chooser has the following features:
 ## Example: Using SelectionListener and default color chooser
 ```java
 ...
-final ColorButton colorButton = new ColorButton(parent);
+final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
 colorButton.setText("Click me!");
 
 // initialize with current background rgb
@@ -50,14 +51,14 @@ colorButton.addSelectionListener(new SelectionAdapter() {
 ## Example: ColorButton without Listeners
 ```java
 ...
-final ColorButton colorButton = new ColorButton(parent);
+final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
 colorButton.setText("Click me!");
 
 // initialize with current background rgb
 colorButton.setRGB(shell.getBackground().getRGB());
 
 // define the color chooser factory
-colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal, false, false));
+colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal));
 
 // the color consumer is called when a color was selected by user
 colorButton.setColorConsumer(rgb -> {
@@ -71,7 +72,7 @@ colorButton.setColorConsumer(rgb -> {
 ## Example: Color picker with user defined color list
 ```java
 ...
-final ColorButton colorButton = new ColorButton(parent);
+final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
 colorButton.setText("Background");
 
 // define the color list
