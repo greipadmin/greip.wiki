@@ -41,7 +41,7 @@ button.setFontConsumer((fd, rgb) -> {
 ...
 ```
 
-# Example: select font and color by using SelectionListener
+# Example: handling font selection with SelectionListener
 ```Java
 ...
 final FontButton button = new FontButton(shell, SWT.NONE);
