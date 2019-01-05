@@ -18,62 +18,52 @@ The FontButton widget allow the user to select a font from all available fonts i
 * ```void setDropDownArrowVisible(boolean)``` switch visibility of drop down arrow.
 * ```boolean isDropDownArrowVisible()``` returns the visibility of drop down arrow.
 
-# Example
+# Example: select font only
 ```Java
-public static void main(final String[] args) {
-  final Display display = new Display();
-  final Shell shell = new Shell(display);
+...
+final FontButton button = new FontButton(shell, SWT.NONE);
+button.setText("  Select Font  ");
+button.setFontConsumer(fd -> {
+  [ consume selected font data here ]
+});
+...
+```
 
-  // configure the shell
-  shell.setLayout(new GridLayout());
-  shell.setText("Greip - FontButton Example");
-  shell.setSize(450, 300);
+# Example: select font and color
+```Java
+...
+final FontButton button = new FontButton(shell, SWT.NONE);
+button.setText("  Select Font  ");
+button.setColorChooserFactory(new ColorChooserRGB.Factory(ColorResolution.Minimal));
+button.setFontConsumer((fd, rgb) -> {
+  [ consume selected font data and color here ]
+});
+...
+```
 
-  // create color and font registry
-  final FontRegistry fontRegistry = new FontRegistry(display, true);
-  final ColorRegistry colorRegistry = new ColorRegistry(display, true);
+# Example: select font and color by using SelectionListener
+```Java
+...
+final FontButton button = new FontButton(shell, SWT.NONE);
+button.setText("  Select Font  ");
 
-  // create the font button
-  final FontButton button = new FontButton(shell, SWT.NONE);
-  button.setLayoutData(new GridData(SWT.CENTER, SWT.CENTER, false, false));
-  button.setText("  Select Font...  ");
+// allow color selection
+button.setColorChooserFactory(new ColorChooserHSB.Factory(ColorResolution.Maximal, true, true));
 
-  // create a label to display the selected font
-  final Label lblFontName = new Label(shell, SWT.CENTER);
-  lblFontName.setLayoutData(new GridData(SWT.FILL, SWT.FILL, true, true));
-  lblFontName.setBackground(display.getSystemColor(SWT.COLOR_WHITE));
+// add selection listener
+button.addListener(SWT.Selection, e -> {
+  // sets the initial font and color
+  button.setFontData(shell.getFont().getFontData()[0]);
+  button.setFontColor(shell.getForeground().getRGB());
 
-  // define color chooser factory
-  button.setColorChooserFactory(new ColorChooserHSB.Factory(ColorResolution.Maximal, true, true));
+  // open the font chooser popup
+  if (chooseFont()) {
+    // get selected font and color
+    final FontData fd = button.getFontData();
+    final RGB rgb = button.getFontColor();
 
-  // add selection listener
-  button.addListener(SWT.Selection, e -> {
-    // sets the initial font and color
-    button.setFontData(lblFontName.getFont().getFontData()[0]);
-    button.setFontColor(lblFontName.getForeground().getRGB());
-
-    // open the font chooser popup
-    if (chooseFont()) {
-      // get selected font and color
-      final FontData fd = button.getFontData();
-      final RGB rgb = button.getFontColor();
-
-      // apply the selected font
-      fontRegistry.put(fd.toString(), new FontData[] { fd });
-      lblFontName.setFont(fontRegistry.get(fd.toString()));
-      lblFontName.setText(fd.getName());
-
-      // apply the selected color
-      colorRegistry.put(rgb.toString(), rgb);
-      lblFontName.setForeground(colorRegistry.get(rgb.toString()));
-    }
-  });
-
-  shell.open();
-	
-  while (!shell.isDisposed()) {
-    if (!display.readAndDispatch()) display.sleep();
+    [ consume selected font data and color here ]
   }
-  display.dispose();
-}
+});
+...
 ```
