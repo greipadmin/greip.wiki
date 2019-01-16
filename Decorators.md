@@ -70,7 +70,7 @@ Displays an percentage value as animated graphic.
 
 You can also use all related getters.
 
-##Example
+## Example
 
 ![](https://github.com/greipadmin/greip/raw/master/wiki/PercentageDecorator.png)
 
