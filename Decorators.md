@@ -135,10 +135,11 @@ public static void main(final String[] args) {
 
   // creates the decorator and set value
   final NumberDecorator decorator = new NumberDecorator(shell);
-  decorator.setValue(73);
+  decorator.setValue(180);
   decorator.setUnit("kg");
-  decorator.setForeground(display.getSystemColor(SWT.COLOR_BLUE));
-  decorator.setCircleColor(display.getSystemColor(SWT.COLOR_DARK_GRAY));
+  decorator.setUnitAlignment(SWT.BOTTOM);
+  decorator.setForeground(display.getSystemColor(SWT.COLOR_BLACK));
+  decorator.setCircleColor(display.getSystemColor(SWT.COLOR_BLUE));
 
   // adds a listener to paint the decorator
   shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
