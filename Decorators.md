@@ -82,7 +82,8 @@ public static void main(final String[] args) {
   // creates the decorator and set value
   final PercentageDecorator decorator = new PercentageDecorator(shell);
   decorator.setMaxValue(200);
-  decorator.setValue(73);
+  decorator.setValue(165);
+  decorator.setNumberFormat(new DecimalFormat("#0.0"));
 
   // configure colors
   final Map<Double, Color> colors = new HashMap<>();
