@@ -52,29 +52,27 @@ public static void main(final String[] args) {
 Displays an percentage value as animated graphic.
 
 ## Methods
-* ```void setFont(final Font font)```, sets the text font
-
-# NumberDecorator
-Displays an absolute number value as animated graphic.
-
-## Methods
+* ```void setCircleBackground(Color color)```, defines the circle background color
+* ```void setCircleForeground(Color color)```, defines the circle foreground color
+* ```void setCircleType(CircleType type)```, defines the type of the circle
 * ```void setFont(final Font font)```, sets the text font
 * ```void setForeground(final Color color)```, sets the foreground (text) color
 * ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
+* ```void setMaxValue(int maxValue)```, sets the maximum number (equal to 100 percent)
+* ```void setNumberFormat(NumberFormat format)```, sets the format for number formatting
 * ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
 * ```void setShowAnimation(boolean animate)```, enables or disables the animation
 * ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
-* ```void setCircleColor(Color color)```, defines the circle color
-* ```void setValue(int value)```, sets the displayed value
 * ```void setUnit(String text)```, sets the unit text
 * ```void setUnitAlignment(int alignment)```, sets the alignment of the unit
 * ```void setUnitFont(Font font)```, sets the font to paint the unit text
+* ```void setValue(int value)```, sets the displayed value
 
 You can also use all related getters.
 
-## Example
+##Example
 
-![](https://github.com/greipadmin/greip/raw/master/wiki/CountDecorator.png)
+![](https://github.com/greipadmin/greip/raw/master/wiki/PercentageDecorator.png)
 
 ```java
 public static void main(final String[] args) {
@@ -82,15 +80,70 @@ public static void main(final String[] args) {
   final Shell shell = new Shell(display);
 
   // creates the decorator and set value
-  final CountDecorator decorator = new CountDecorator(shell);
+  final PercentageDecorator decorator = new PercentageDecorator(shell);
+  decorator.setMaxValue(200);
   decorator.setValue(73);
+
+  // configure colors
+  final Map<Double, Color> colors = new HashMap<>();
+  colors.put(new Double(0), display.getSystemColor(SWT.COLOR_GREEN));
+  colors.put(new Double(75), display.getSystemColor(SWT.COLOR_YELLOW));
+  colors.put(new Double(150), display.getSystemColor(SWT.COLOR_RED));
+  decorator.setTreshholdColors(colors);
+
+  // adds a listener to paint the decorator
+  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
+
+  shell.setText("Greip - PercentageDecorator Example");
+  shell.setSize(300, 150);
+  shell.open();
+
+  while (!shell.isDisposed()) {
+    if (!display.readAndDispatch()) display.sleep();
+  }
+  display.dispose();
+}
+```
+
+# NumberDecorator
+Displays an absolute number value as animated graphic.
+
+## Methods
+* ```void setCircleColor(Color color)```, defines the circle color
+* ```void setFont(final Font font)```, sets the text font
+* ```void setForeground(final Color color)```, sets the foreground (text) color
+* ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
+* ```void setNumberFormat(NumberFormat format)```, sets the format for number formatting
+* ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
+* ```void setShowAnimation(boolean animate)```, enables or disables the animation
+* ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
+* ```void setUnit(String text)```, sets the unit text
+* ```void setUnitAlignment(int alignment)```, sets the alignment of the unit
+* ```void setUnitFont(Font font)```, sets the font to paint the unit text
+* ```void setValue(int value)```, sets the displayed value
+
+You can also use all related getters.
+
+## Example
+
+![](https://github.com/greipadmin/greip/raw/master/wiki/NumberDecorator.png)
+
+```java
+public static void main(final String[] args) {
+  final Display display = new Display();
+  final Shell shell = new Shell(display);
+
+  // creates the decorator and set value
+  final NumberDecorator decorator = new NumberDecorator(shell);
+  decorator.setValue(73);
+  decorator.setUnit("kg");
   decorator.setForeground(display.getSystemColor(SWT.COLOR_BLUE));
   decorator.setCircleColor(display.getSystemColor(SWT.COLOR_DARK_GRAY));
 
   // adds a listener to paint the decorator
   shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
 
-  shell.setText("Greip - CountDecorator Example");
+  shell.setText("Greip - NumberDecorator Example");
   shell.setSize(300, 150);
   shell.open();
 
