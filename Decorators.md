@@ -51,8 +51,11 @@ public static void main(final String[] args) {
 # PercentageDecorator
 Displays an percentage value as animated graphic.
 
-# CountDecorator
-Displays an absolute value as animated graphic.
+## Methods
+* ```void setFont(final Font font)```, sets the text font
+
+# NumberDecorator
+Displays an absolute number value as animated graphic.
 
 ## Methods
 * ```void setFont(final Font font)```, sets the text font
@@ -63,6 +66,9 @@ Displays an absolute value as animated graphic.
 * ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
 * ```void setCircleColor(Color color)```, defines the circle color
 * ```void setValue(int value)```, sets the displayed value
+* ```void setUnit(String text)```, sets the unit text
+* ```void setUnitAlignment(int alignment)```, sets the alignment of the unit
+* ```void setUnitFont(Font font)```, sets the font to paint the unit text
 
 You can also use all related getters.
 
