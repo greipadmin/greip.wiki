@@ -1,7 +1,7 @@
 # Introduction
-![](https://github.com/greipadmin/greip/raw/master/wiki/Tile.png)
-
 Tile is a powerful widget with many formatted text sections in combination with a graphical decorator.
+
+![](https://github.com/greipadmin/greip/raw/master/wiki/Tile.png)
 
 # Constructor
 * ```Tile(Composite parent, int style)```
