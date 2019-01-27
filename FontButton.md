@@ -18,52 +18,10 @@ The FontButton widget allow the user to select a font from all available fonts i
 * ```void setDropDownArrowVisible(boolean)``` switch visibility of drop down arrow.
 * ```boolean isDropDownArrowVisible()``` returns the visibility of drop down arrow.
 
-# Example: select font only
-```Java
-...
-final FontButton button = new FontButton(shell, SWT.NONE);
-button.setText("  Select Font  ");
-button.setFontConsumer(fd -> {
-  [ consume selected font data here ]
-});
-...
-```
-
-# Example: select font and color
-```Java
-...
-final FontButton button = new FontButton(shell, SWT.NONE);
-button.setText("  Select Font  ");
-button.setColorChooserFactory(new ColorChooserRGB.Factory(ColorResolution.Minimal));
-button.setFontConsumer((fd, rgb) -> {
-  [ consume selected font data and color here ]
-});
-...
-```
-
-# Example: handling font selection with SelectionListener
-```Java
-...
-final FontButton button = new FontButton(shell, SWT.NONE);
-button.setText("  Select Font  ");
-
-// allow color selection
-button.setColorChooserFactory(new ColorChooserHSB.Factory(ColorResolution.Maximal, true, true));
-
-// add selection listener
-button.addListener(SWT.Selection, e -> {
-  // sets the initial font and color
-  button.setFontData(shell.getFont().getFontData()[0]);
-  button.setFontColor(shell.getForeground().getRGB());
-
-  // open the font chooser popup
-  if (chooseFont()) {
-    // get selected font and color
-    final FontData fd = button.getFontData();
-    final RGB rgb = button.getFontColor();
-
-    [ consume selected font data and color here ]
-  }
-});
-...
-```
+# Examples
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample1.java)
+allows the selection of a font, its size and styles.
+* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample2.java) 
+allows you to choose a font as well as the color.
+* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample3.java) 
+demonstrates the use of a font consumer instead of an selection listener.
