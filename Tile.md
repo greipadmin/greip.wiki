@@ -31,9 +31,9 @@ t line wrapping is enabled
 * ```Color getBorderColor()``` gets the defined border color
 * ```void setBorderWidth(int borderWith)``` sets the witdh of the border
 * ```int getBorderWidth()``` returns the border width
-* ```void setEdgeRadius(int edgeRadius)``` sets the radius of rounded edges when the border line is drawn
-* ```int getEdgesRadius()``` returns the defined radius
-* ```void setHighlight(boolean highlight)``` enables or disables highlighting on mose over
+* ```void setCornerRadius(int radius)``` sets the radius of rounded corners
+* ```int getCornerRadius()``` returns the defined radius
+* ```void setHighlight(boolean highlight)``` enables or disables highlighting on mouse over
 * ```boolean isHighlight()``` returns whether or not highlighting is enabled
 * ```void setMargins(int marginWidth, int marginHeight)``` defines the controls margin width and height
 * ```Point getMargins()``` returns the margins
