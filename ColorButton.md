@@ -28,68 +28,11 @@ A color chooser has the following features:
 * Show/hide RGB info.
 * Preview with old and new color.
 
-## Example: Using SelectionListener and default color chooser
-```java
-...
-final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
-colorButton.setText("Click me!");
-
-// initialize with current background rgb
-colorButton.setRGB(shell.getBackground().getRGB());
-
-colorButton.addSelectionListener(new SelectionAdapter() {
-  @Override
-  public void widgetSelected(final SelectionEvent e) {
-    if (colorButton.chooseRGB()) {
-      RGB rgb = colorButton.getRGB();
-      [ enter your own code here ]
-    }
-  }
-});
-...
-```
-## Example: ColorButton without Listeners
-```java
-...
-final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
-colorButton.setText("Click me!");
-
-// initialize with current background rgb
-colorButton.setRGB(shell.getBackground().getRGB());
-
-// define the color chooser factory
-colorButton.setColorChooserFactory(new ColorWheelChooser.Factory(ColorResolution.Minimal));
-
-// the color consumer is called when a color was selected by user
-colorButton.setColorConsumer(rgb -> {
-  [ enter your own code here ]
-});
-...
-```
 # Color picker
 * ```ColorPicker```, selects a color from a predefined or user defined color list. When you call ```setRGB(RGB)```, the nearest color in the list is selected.
 
-## Example: Color picker with user defined color list
-```java
-...
-final ColorButton colorButton = new ColorButton(parent, SWT.NONE);
-colorButton.setText("Background");
-
-// define the color list
-final RGB[] rgbs = new RGB[] {
-		display.getSystemColor(SWT.COLOR_WHITE).getRGB(),
-		display.getSystemColor(SWT.COLOR_YELLOW).getRGB(),
-		display.getSystemColor(SWT.COLOR_GREEN).getRGB(),
-		display.getSystemColor(SWT.COLOR_RED).getRGB(),
-		display.getSystemColor(SWT.COLOR_CYAN).getRGB(),
-		display.getSystemColor(SWT.COLOR_MAGENTA).getRGB(),
-		display.getSystemColor(SWT.COLOR_BLUE).getRGB(),
-		display.getSystemColor(SWT.COLOR_GRAY).getRGB(), 
-		display.getSystemColor(SWT.COLOR_BLACK).getRGB()};
-
-colorButton.setColorChooserFactory(new ColorPicker.Factory(rgbs));
-colorButton.setColorConsumer(rgb -> {
-  [ enter your own code here ]
-});
-...
-```
+# Examples
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample1.java) demonstrates the use with a default color chooser factory and a classical selectionListener
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample2.java) shows the use of an color consumer and the definition of a color chooser factory.
+* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample3.java) shows the use of an color picker with a list of predefined colors.
+* [Sample4](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample4.java) uses an color chooser as widget.
