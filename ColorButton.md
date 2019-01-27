@@ -32,7 +32,7 @@ A color chooser has the following features:
 * ```ColorPicker```, selects a color from a predefined or user defined color list. When you call ```setRGB(RGB)```, the nearest color in the list is selected.
 
 # Examples
-* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample1.java) demonstrates the use with a default color chooser factory and a classical selection listener
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample1.java) demonstrates the use with a default color chooser factory and a classical selection listener.
 * [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample2.java) shows the use of an color consumer and the definition of a color chooser factory.
 * [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample3.java) shows the use of an color picker with a list of predefined colors.
 * [Sample4](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/color/Sample4.java) uses an color chooser as widget.
