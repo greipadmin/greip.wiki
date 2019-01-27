@@ -24,4 +24,4 @@ The size of the widget is the scaled size of the image. Is no image loaded, the 
 
 # Examples
 * [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/picture/Sample1.java) allows the selection of an image and then displays it with a fixed height
-* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/picture/Sample1.java) displays an animated GIF and surrounds it with a border that has rounded corners
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/picture/Sample2.java) displays an animated GIF and surrounds it with a border that has rounded corners
