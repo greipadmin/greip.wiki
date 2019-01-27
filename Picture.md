@@ -22,15 +22,6 @@ This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, G
 
 The size of the widget is the scaled size of the image. Is no image loaded, the size is ```Point(0, 0)```.
 
-# Example
-```Java
-final Picture picture = new Picture(shell, SWT.BORDER);
-
-final FileDialog dialog = new FileDialog(shell);
-dialog.setFilterExtensions(new String[] { "*.bmp;*.gif;*.jpg;*.png" });
-final String filename = dialog.open();
-
-if (filename != null) {
-  picture.loadImage(filename);
-}
-```
+# Examples
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/picture/Sample1.java) allows the selection of an image and then displays it with a fixed height
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/picture/Sample1.java) displays an animated GIF and surrounds it with a border that has rounded corners
