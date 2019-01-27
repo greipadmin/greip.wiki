@@ -17,8 +17,8 @@ This widget simply shows a Picture. Supported picture formats: PNG, BMP, JPEG, G
 * ```int getBorderWidth()``` returns the current border width.
 * ```void setBorderColor(Color color)``` sets the border color.
 * ```Color getBorderColor()``` returns the current border color.
-* ```void setEdgeRadius(int radius)``` set the radius of rounded border edges.
-* ```int getEdgeRadius()``` returns the radius of rounded border edges.
+* ```void setCornerRadius(int radius)``` set the radius of rounded corners.
+* ```int getCornerRadius()``` returns the radius of rounded corners.
 
 The size of the widget is the scaled size of the image. Is no image loaded, the size is ```Point(0, 0)```.
 
