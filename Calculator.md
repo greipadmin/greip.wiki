@@ -35,28 +35,9 @@ The easiest way is to use an ```CalculatorTextAdapter```. The adapter handles th
 * ```setCalculatorConfiguerer(Consumer\<Calculator\>)``` defines a callback for calculator initialization.
 * ```openCalculatorWhen(Predicate\<Event\>)``` defines the key sequence for open calculator. Default is "=".
 
-## Minimal example
-```java
-public static void main(final String[] args) {
-  final Display display = new Display();
-  final Shell shell = new Shell(display);
-  shell.setLayout(new GridLayout());
-
-  final Text txt = new Text(shell, SWT.RIGHT | SWT.BORDER);
-  txt.setLayoutData(new GridData(100, SWT.DEFAULT));
-
-  new CalculatorTextAdapter(txt);
-  txt.setText("0");
-
-  shell.pack();
-  shell.open();
-
-  while (!shell.isDisposed()) {
-    if (!display.readAndDispatch()) display.sleep();
-  }
-  display.dispose();
-}
-```
+## Examples
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/calculator/Sample1.java) shows how to use the calculator in a resizable window.
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/calculator/Sample2.java) demonstrates how to use the calculator in conjunction with an SWT Text widget.
 ## Full featured example
 ```java
 public static void main(final String[] args) {
