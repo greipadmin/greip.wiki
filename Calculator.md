@@ -35,10 +35,10 @@ The easiest way is to use an ```CalculatorTextAdapter```. The adapter handles th
 * ```setCalculatorConfiguerer(Consumer\<Calculator\>)``` defines a callback for calculator initialization.
 * ```openCalculatorWhen(Predicate\<Event\>)``` defines the key sequence for open calculator. Default is "=".
 
-## Examples
+# Examples
 * [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/calculator/Sample1.java) shows how to use the calculator in a resizable window.
 * [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/calculator/Sample2.java) demonstrates how to use the calculator in conjunction with an SWT Text widget.
-## Full featured example
+# Full featured example
 ```java
 public static void main(final String[] args) {
   final Display display = new Display();
