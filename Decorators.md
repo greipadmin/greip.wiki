@@ -24,30 +24,6 @@ Paint an image to the parent control. Supports all image formats supported by ``
 * ```void loadImage(String filename)```, loads an image from the file
 * ```void setImage(Image image)```, sets an image
 * ```void scaleTo(final Point scaleTo)```, scales the image to the defined size
-
-## Example
-```java
-public static void main(final String[] args) {
-  final Display display = new Display();
-  final Shell shell = new Shell(display);
-
-  // creates the decorator and sets the image
-  final ImageDecorator decorator = new ImageDecorator(shell);
-  decorator.setImage(display.getSystemImage(SWT.ICON_INFORMATION));
-
-  // adds a listener to paint the decorator
-  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
-
-  shell.setText("Greip - ImageDecorator Example");
-  shell.setSize(300, 100);
-  shell.open();
-
-  while (!shell.isDisposed()) {
-    if (!display.readAndDispatch()) display.sleep();
-  }
-  display.dispose();
-}
-```
 # PercentageDecorator
 Displays an percentage value as animated graphic.
 
@@ -70,41 +46,6 @@ Displays an percentage value as animated graphic.
 
 You can also use all related getters.
 
-## Example
-
-![](https://github.com/greipadmin/greip/raw/master/wiki/PercentageDecorator.png)
-
-```java
-public static void main(final String[] args) {
-  final Display display = new Display();
-  final Shell shell = new Shell(display);
-
-  // creates the decorator and set value
-  final PercentageDecorator decorator = new PercentageDecorator(shell);
-  decorator.setMaxValue(200);
-  decorator.setValue(165);
-  decorator.setNumberFormat(new DecimalFormat("#0.0"));
-
-  // configure colors
-  final Map<Double, Color> colors = new HashMap<>();
-  colors.put(new Double(0), display.getSystemColor(SWT.COLOR_GREEN));
-  colors.put(new Double(75), display.getSystemColor(SWT.COLOR_YELLOW));
-  colors.put(new Double(150), display.getSystemColor(SWT.COLOR_RED));
-  decorator.setTreshholdColors(colors);
-
-  // adds a listener to paint the decorator
-  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
-
-  shell.setText("Greip - PercentageDecorator Example");
-  shell.setSize(300, 150);
-  shell.open();
-
-  while (!shell.isDisposed()) {
-    if (!display.readAndDispatch()) display.sleep();
-  }
-  display.dispose();
-}
-```
 
 # NumberDecorator
 Displays an absolute number value as animated graphic.
@@ -125,33 +66,8 @@ Displays an absolute number value as animated graphic.
 
 You can also use all related getters.
 
-## Example
-
-![](https://github.com/greipadmin/greip/raw/master/wiki/NumberDecorator.png)
-
-```java
-public static void main(final String[] args) {
-  final Display display = new Display();
-  final Shell shell = new Shell(display);
-
-  // creates the decorator and set value
-  final NumberDecorator decorator = new NumberDecorator(shell);
-  decorator.setValue(180);
-  decorator.setUnit("kg");
-  decorator.setUnitAlignment(SWT.BOTTOM);
-  decorator.setForeground(display.getSystemColor(SWT.COLOR_BLACK));
-  decorator.setCircleColor(display.getSystemColor(SWT.COLOR_BLUE));
-
-  // adds a listener to paint the decorator
-  shell.addListener(SWT.Paint, e -> decorator.doPaint(e.gc, 100, 10));
-
-  shell.setText("Greip - NumberDecorator Example");
-  shell.setSize(300, 150);
-  shell.open();
-
-  while (!shell.isDisposed()) {
-    if (!display.readAndDispatch()) display.sleep();
-  }
-  display.dispose();
-}
-```
+# Examples
+* [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample1.java) shows the display of an animated GIF using the ```ImageDecorator```.
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample2.java) shows the use of an ```ShapeDecorator```. The graphical shape is configured as circle.
+* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample3.java) shows the use of an ```ShapeDecorator``` to display a formatted date.
+* [Sample4](https://github.com/greipadmin/greip/blo/master/org.greip.samples/src/org/greip/samples/decorator/Sample4.java) shows the use of a ```PercentageDecorator```.
