@@ -48,16 +48,17 @@ Displays an percentage value as animated graphic.
 You can also use all related getters.
 
 
-# NumberDecorator
+# ShapeDecorator
 Displays an absolute number value as animated graphic.
 
 ## Methods
-* ```void setCircleColor(Color color)```, defines the circle color
+* ```void setBackground(Color color)```, defines the shape color
+* ```void setCornerArc(int arcWidth, int arcHeight)```, defines how the corners of the figure should be rounded off
 * ```void setFont(final Font font)```, sets the text font
 * ```void setForeground(final Color color)```, sets the foreground (text) color
-* ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
+* ```void setLineWidth(int width)```, defines the line width with which the shape is drawn
 * ```void setNumberFormat(NumberFormat format)```, sets the format for number formatting
-* ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
+* ```void setShapeSize(int width, int height)```, defines the size of the shape
 * ```void setShowAnimation(boolean animate)```, enables or disables the animation
 * ```void setTreshholdColors(Map<Integer, Color> treshholdMap)```, defines color treshholds
 * ```void setUnit(String text)```, sets the unit text
