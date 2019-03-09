@@ -70,6 +70,6 @@ You can also use all related getters.
 
 # Examples
 * [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample1.java) shows the display of an animated GIF using the ```ImageDecorator```.
-* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample2.java) shows the use of an ```ShapeDecorator```. The graphical shape is configured as circle.
-* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample3.java) shows the use of an ```ShapeDecorator``` to display a formatted date.
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample2.java) shows the use of an ```ShapeDecorator```. The shape is configured as a circle.
+* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/decorator/Sample3.java) shows the use of an ```ShapeDecorator``` to display a formatted date. The shape is configured to paint a rectangle with rounded corners.
 * [Sample4](https://github.com/greipadmin/greip/blo/master/org.greip.samples/src/org/greip/samples/decorator/Sample4.java) shows the use of a ```PercentageDecorator```.
