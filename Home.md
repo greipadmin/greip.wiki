@@ -6,6 +6,7 @@ Currently Greip contains the following widgets:
   * **_ColorChooserHSB_**, selects a color by hue, brightness and saturation.
   * **_ColorChooserRGB_**, selects a color by red, green, blue.
   * **_ColorWheel_**, selects a color from a color wheel.
+  * **_ColorCircleChooser_**, selects a color by hue, brightness and saturation. The hue is selected by a color circle.
   * **_ColorPicker_**, selects a color from a predefined or user defined color list.
 * **[FontButton](https://github.com/greipadmin/greip/wiki/FontButton)** allow the user to select a font.
 * **[Picture](https://github.com/greipadmin/greip/wiki/Picture)**, a widget that displays a picture (including animated GIFs).
