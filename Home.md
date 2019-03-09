@@ -18,4 +18,4 @@ Greip also contains the following useful classes:
 * **[Decorators](https://github.com/greipadmin/greip/wiki/Decorator)**, decorates controls with graphical content.
   * **_ImageDecorator_**, displays a picture (including animated GIFs).
   * **_PercentageDecorator_**, displays a percentage value as animated graphic.
-  * **_NumberDecorator_**, displays a integer value as animated graphic.
+  * **_ShapeDecorator_**, displays a integer value as animated graphic.
