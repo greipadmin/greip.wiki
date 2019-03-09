@@ -35,6 +35,7 @@ Displays an percentage value as animated graphic.
 * ```void setForeground(final Color color)```, sets the foreground (text) color
 * ```void setInnerDiameter(int innerDiameter)```, sets the inner diameter in pixels
 * ```void setMaxValue(int maxValue)```, sets the maximum number (equal to 100 percent)
+* ```void setMinValue(int minValue)```, sets the minimum number (equal to zero percent)
 * ```void setNumberFormat(NumberFormat format)```, sets the format for number formatting
 * ```void setOuterDiameter(int outerDiameter)```, sets the outer diameter in pixels
 * ```void setShowAnimation(boolean animate)```, enables or disables the animation
