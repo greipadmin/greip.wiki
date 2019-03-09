@@ -21,6 +21,7 @@ The ColorButton widget allow the user to select a color. You can use different c
 # Color choosers
 * ```ColorChooserHSB```, selects a color by hue, brightness and saturation.
 * ```ColorChooserRGB```, selects a color by red, green, blue.
+* ```ColorCircleChooser```, selects a color by hue, brightness and saturation. The hue is displayed as an color circle.
 * ```ColorWheelChooser```, selects a color from a color wheel.
 
 A color chooser has the following features:
