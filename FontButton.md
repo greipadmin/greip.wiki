@@ -21,7 +21,7 @@ The FontButton widget allow the user to select a font from all available fonts i
 # Examples
 * [Sample1](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample1.java)
 allows the selection of a font, its size and styles.
-* [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample2.java) 
+* [Sample2](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample2.java) 
 allows you to choose a font as well as the color.
 * [Sample3](https://github.com/greipadmin/greip/blob/master/org.greip.samples/src/org/greip/samples/font/Sample3.java) 
 demonstrates the use of a font consumer instead of an selection listener.
